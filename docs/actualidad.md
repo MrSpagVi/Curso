@@ -6,7 +6,7 @@ title: Actualidad
 
 Últimos titulares de fuentes que dictan agenda en ciencia política y geopolítica. Actualizado automáticamente cada día (vía GitHub Actions).
 
-_Última actualización: 2026-11-30 17:53 UTC_
+_Última actualización: 2026-12-02 00:46 UTC_
 
 !!! tip "Ritual mensual — #actualidad"
     El último sábado de cada mes: agarrá **un** titular de los de abajo y escribí **300 palabras** aplicándole **2 autores** del último mes que leíste. ¿Qué diría cada uno? ¿En qué chocan? No resumas la noticia — usala como caso para pensar con las herramientas que venís construyendo. Guardá el texto con el tag `#actualidad` en tu sistema de notas. Esto convierte la teoría en criterio sobre la coyuntura: el objetivo del plan no es citar a Maquiavelo, es leer el presente con él.
@@ -17,29 +17,29 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.realinstitutoelcano.
 
 ## BBC News Mundo
 
-- **[Los gráficos que muestran la magnitud de la victoria de la derecha en las elecciones en España](https://www.bbc.com/mundo/articles/cmvg2vje348qo?at_medium=RSS&at_campaign=rss)** · *2026-11-30*
-  - El PP resultó ganador de unas elecciones que tuvieron una participación histórica y que marcó el fin del PSOE al frente del gobierno. Te lo explicamos en cuatro gráficos.
-- **[Análisis de la BBC: el Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?](https://www.bbc.com/mundo/articles/ckz74pl1n50wo?at_medium=RSS&at_campaign=rss)** · *2026-11-30*
-  - El PP ya colabora con el partido de extrema derecha en cuatro regiones, pero gobernar a nivel nacional sería muy diferente.
-- **[Quiénes son los grandes ganadores y perdedores de las elecciones en España](https://www.bbc.com/mundo/articles/ckjwj99ewqvjo?at_medium=RSS&at_campaign=rss)** · *2026-11-30*
-  - Alberto Núñez Feijóo es el probable próximo presidente del gobierno español después de que los votantes pusieran fin el domingo a los ocho años de mandato de Pedro Sánchez. Estas son algunas de las figuras que mejor y peor paradas quedaron…
-- **[Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital](https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss)** · *2026-11-30*
-  - El temblor, que de momento no ha causado daños graves, también se sintió en la vecina Guatemala.
-- **[La creciente moda en Europa de los autos pequeños que no circulan a más de 45km/h](https://www.bbc.com/mundo/articles/ckqx52y1r85xo?at_medium=RSS&at_campaign=rss)** · *2026-11-30*
-  - Antes considerados coches para personas mayores y residentes de zonas rurales, los coches pequeños están ganando popularidad entre un público más joven.
+- **["Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada"](https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss)** · *2026-12-01*
+  - La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.
+- **["Pensamos que el VIH es una epidemia del pasado y por eso bajamos la guardia": por qué aumentan las nuevas infecciones del virus en América Latina](https://www.bbc.com/mundo/articles/ck987ley4vd0o?at_medium=RSS&at_campaign=rss)** · *2026-12-01*
+  - Para el Día Mundial del Sida, BBC Mundo conversó con dos personas que viven con VIH y con expertos sobre la situación en América Latina, donde entre 2010 y 2025 las nuevas infecciones aumentaron 25%.
+- **[Por primera vez en una década, más venezolanos regresan a su país de los que emigran, según la OIM](https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss)** · *2026-12-01*
+  - La directora general de la OIM, Amy Pope, fue recibida en Venezuela por la presidenta encargada Delcy Rodríguez y aseguró que la dinámica de la migración venezolana está cambiando.
+- **[Muere el legendario actor Michael Caine a los 93 años](https://www.bbc.com/mundo/articles/c6kgvzxddj7zo?at_medium=RSS&at_campaign=rss)** · *2026-12-01*
+  - Durante su amplia carrera, Caine se convirtió en un ícono del cine británico y participó en más de 100 películas.
+- **[Por qué el "estado de flujo" podría ser la clave de la felicidad (y cómo conseguirlo)](https://www.bbc.com/mundo/articles/cv2d9r8dg1lwo?at_medium=RSS&at_campaign=rss)** · *2026-12-01*
+  - Quienes alcanzan el "estado de flujo" suelen experimentar una mayor sensación de bienestar y una menor depresión.
 
 ## El País — Internacional
 
-- **[El conservador Ulf Kristersson es reelegido primer ministro en Suecia tras el fracaso del centroizquierda para formar Gobierno](https://elpais.com/internacional/2026-11-30/el-conservador-ulf-kristersson-es-reelegido-primer-ministro-en-suecia-tras-el-fracaso-del-centroizquierda-para-formar-gobierno.html)** · *2026-11-30*
-  - El mandatario logra la investidura en una votación parlamentaria en la que se ha abstenido la ultraderecha
-- **[Nicolas Sarkozy, condenado a cinco años de cárcel por asociación ilícita para obtener financiación del régimen libio de Gadafi](https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html)** · *2026-11-30*
-  - El expresidente francés ya había sido sentenciado en septiembre de 2025. El juez deja en suspenso la entrada en prisión hasta que se resuelva el último recurso presentado por el exmandatario
-- **[El expresidente de Filipinas Rodrigo Duterte se declara no culpable de crímenes contra la humanidad en el Tribunal Penal Internacional](https://elpais.com/internacional/2026-11-30/el-expresidente-de-filipinas-rodrigo-duterte-se-declara-no-culpable-de-crimenes-contra-la-humanidad-en-el-tribunal-penal-internacional.html)** · *2026-11-30*
-  - La Corte de La Haya le juzga por las ejecuciones extrajudiciales en su lucha contra las drogas. La campaña costó la vida a 6.000 personas, pero los grupos de derechos humanos disparan esa cifra hasta las 30.000 víctimas
+- **[Eisenkot sella un acuerdo clave para echar a Netanyahu del Gobierno en Israel](https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html)** · *2026-12-01*
+  - El pacto, con el partido de Bennett, permitirá conformar un Ejecutivo en minoría, con el apoyo de una formación ultraortodoxa y al menos una árabe. El previsible próximo primer ministro habla por vez primera con Trump
+- **[Un grupo de colonos israelíes incendia una iglesia en un pueblo palestino cristiano de Cisjordania](https://elpais.com/internacional/2026-12-01/un-grupo-de-colonos-israelies-incendia-una-iglesia-en-un-pueblo-palestino-cristiano-de-cisjordania.html)** · *2026-12-01*
+  - Los radicales intentan quemar otro templo en una localidad distinta y dejan pintadas en hebreo con frases como “Guerra religiosa” y “Cristianos, fuera de nuestro país”
+- **[Ana Peyró Llopis, primera jueza española del Tribunal Penal Internacional: “El TPI es la única oportunidad para las víctimas de que haya rendición de cuentas”](https://elpais.com/internacional/2026-12-01/ana-peyro-llopis-primera-jueza-espanola-del-tribunal-penal-internacional-el-tpi-es-la-unica-oportunidad-para-las-victimas-de-que-haya-rendicion-de-cuentas.html)** · *2026-12-01*
+  - La jurista quiere contribuir a que el organismo tenga una sola voz para fortalecerse en medio de las sanciones que le han sido impuestas por EE UU, junto a sus jueces y fiscales
+- **[Fuera de nuestra tierra](https://elpais.com/internacional/2026-12-01/fuera-de-nuestra-tierra.html)** · *2026-12-01*
+  - Los ataques simultáneos contra dos iglesias y un monasterio cruzan una línea roja en un contexto de ataques diarios de colonos, que gozan de una impunidad prácticamente total
 - **[El peligro para la democracia no es una exageración](https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html)** · *2026-11-29*
   - La toxicidad de Trump tras las elecciones en EE UU se mantiene intacta. Ahora estará bajo control parlamentario, pero podrá recurrir al veto presidencial, que promete utilizar a discreción
-- **[Richard Posner, el juez que quería que las leyes tuvieran sentido](https://elpais.com/internacional/2026-11-25/richard-posner-el-juez-que-queria-que-las-leyes-tuvieran-sentido.html)** · *2026-11-25*
-  - El magistrado, fallecido el 10 de noviembre a los 87 años, ha sido el jurista más influyente de Estados Unidos en el último medio siglo
 
 ## Le Monde Diplomatique (Cono Sur)
 
@@ -47,16 +47,16 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.eldiplo.org/feed/](h
 
 ## The Conversation — Global
 
-- **[The Spanish left had a successful, viral online campaign. They still lost the election](https://theconversation.com/the-spanish-left-had-a-successful-viral-online-campaign-they-still-lost-the-election-296902)** · *2026-11-30*
-  - Spain’s election shows the limits of virality – millions of views weren’t enough to keep Pedro Sánchez in power.
-- **[GTA 6 and the growing influence of unhealthy food marketing in gaming](https://theconversation.com/gta-6-and-the-growing-influence-of-unhealthy-food-marketing-in-gaming-297597)** · *2026-11-30*
-  - Research suggests that food marketing in digital entertainment can influence children’s food preferences and eating habits.
-- **[Women need better follow-up care and emotional support after miscarriage](https://theconversation.com/women-need-better-follow-up-care-and-emotional-support-after-miscarriage-297103)** · *2026-11-30*
-  - Interviews in Hong Kong and a survey in England reveal gaps in miscarriage care, from a lack of privacy at diagnosis to too little support afterwards.
-- **[What Spain’s political shift means for Vox and Europe’s far right axis](https://theconversation.com/what-spains-political-shift-means-for-vox-and-europes-far-right-axis-297901)** · *2026-11-30*
-  - A political scientist looks at what Spain’s conservative victory signals both at home and within the scheme of Europe’s broader nationalist movement.
-- **[Can AI be trusted with people’s medical records?](https://theconversation.com/can-ai-be-trusted-with-peoples-medical-records-296233)** · *2026-11-30*
-  - Recent incidents show that the security of health data must be re-thought in the era of AI.
+- **[Warren Buffett, titan of the investment world, taught the power of patience in markets](https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073)** · *2026-12-01*
+  - Buffett showed that success rests on discipline and trust. His death marks the end of an era in capitalism.
+- **[Rising seas threaten ancestral sites along the Gippsland coast. This new map will help Indigenous rangers respond](https://theconversation.com/rising-seas-threaten-ancestral-sites-along-the-gippsland-coast-this-new-map-will-help-indigenous-rangers-respond-294678)** · *2026-12-01*
+  - Comparing historic aerial photos with satellite imagery shows how fast Gippsland’s coastline is changing – and which ancient sites are at risk
+- **[Food allergies have dropped by 30% since parents were advised to introduce peanuts early](https://theconversation.com/food-allergies-have-dropped-by-30-since-parents-were-advised-to-introduce-peanuts-early-296602)** · *2026-12-01*
+  - The past advice was to delay foods that could cause allergies. We now know introducing these foods early teaches babies’ immune systems that they’re safe.
+- **[Where cities flood isn’t always where the rain falls](https://theconversation.com/where-cities-flood-isnt-always-where-the-rain-falls-297145)** · *2026-12-01*
+  - The heaviest rain and worst flooding can happen miles apart. Protecting lives and infrastructure requires knowing where rain falls and where it may cause flooding.
+- **[‘100% Pure’? New scorecard ranks NZ just 75th for its relationship with nature](https://theconversation.com/100-pure-new-scorecard-ranks-nz-just-75th-for-its-relationship-with-nature-296926)** · *2026-12-01*
+  - A new UN index puts NZ well behind many European countries. But it also offers clues about how to improve the country’s relationship with nature.
 
 ## Nueva Sociedad
 
