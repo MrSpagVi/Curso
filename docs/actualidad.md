@@ -6,7 +6,7 @@ title: Actualidad
 
 Últimos titulares de fuentes que dictan agenda en ciencia política y geopolítica. Actualizado automáticamente cada día (vía GitHub Actions).
 
-_Última actualización: 2026-12-02 00:46 UTC_
+_Última actualización: 2026-12-03 05:57 UTC_
 
 !!! tip "Ritual mensual — #actualidad"
     El último sábado de cada mes: agarrá **un** titular de los de abajo y escribí **300 palabras** aplicándole **2 autores** del último mes que leíste. ¿Qué diría cada uno? ¿En qué chocan? No resumas la noticia — usala como caso para pensar con las herramientas que venís construyendo. Guardá el texto con el tag `#actualidad` en tu sistema de notas. Esto convierte la teoría en criterio sobre la coyuntura: el objetivo del plan no es citar a Maquiavelo, es leer el presente con él.
@@ -17,25 +17,25 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.realinstitutoelcano.
 
 ## BBC News Mundo
 
-- **["Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada"](https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss)** · *2026-12-01*
-  - La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.
-- **["Pensamos que el VIH es una epidemia del pasado y por eso bajamos la guardia": por qué aumentan las nuevas infecciones del virus en América Latina](https://www.bbc.com/mundo/articles/ck987ley4vd0o?at_medium=RSS&at_campaign=rss)** · *2026-12-01*
-  - Para el Día Mundial del Sida, BBC Mundo conversó con dos personas que viven con VIH y con expertos sobre la situación en América Latina, donde entre 2010 y 2025 las nuevas infecciones aumentaron 25%.
-- **[Por primera vez en una década, más venezolanos regresan a su país de los que emigran, según la OIM](https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss)** · *2026-12-01*
-  - La directora general de la OIM, Amy Pope, fue recibida en Venezuela por la presidenta encargada Delcy Rodríguez y aseguró que la dinámica de la migración venezolana está cambiando.
-- **[Muere el legendario actor Michael Caine a los 93 años](https://www.bbc.com/mundo/articles/c6kgvzxddj7zo?at_medium=RSS&at_campaign=rss)** · *2026-12-01*
-  - Durante su amplia carrera, Caine se convirtió en un ícono del cine británico y participó en más de 100 películas.
-- **[Por qué el "estado de flujo" podría ser la clave de la felicidad (y cómo conseguirlo)](https://www.bbc.com/mundo/articles/cv2d9r8dg1lwo?at_medium=RSS&at_campaign=rss)** · *2026-12-01*
-  - Quienes alcanzan el "estado de flujo" suelen experimentar una mayor sensación de bienestar y una menor depresión.
+- **["Papá, tengo miedo": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles](https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss)** · *2026-12-03*
+  - A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá.
+- **["No creo que podamos seguir coexistiendo con los multimillonarios": Naomi Klein](https://www.bbc.com/mundo/articles/cmglrg80p7rro?at_medium=RSS&at_campaign=rss)** · *2026-12-02*
+  - La escritora y activista canadiense crítica del capitalismo cree que el mundo necesita una economía "que vaya mucho más allá de la búsqueda de ganancias y que comience por satisfacer las necesidades más básicas de las personas".
+- **[La denuncia de abusos sexuales de la escritora Ximena Santaolalla contra su poderoso padrastro que genera indignación en México](https://www.bbc.com/mundo/articles/ckzd9g23m053o?at_medium=RSS&at_campaign=rss)** · *2026-12-02*
+  - El caso ha sacado a la luz un drama que, solo en el país norteamericano, afecta a más de 5,4 millones de niños al año, según datos de la OCDE.
+- **[Por qué un condado en California aprobó quitarle el nombre del actor John Wayne a un aeropuerto (y cuál fue la reacción de Trump)](https://www.bbc.com/mundo/articles/cm62pdvwp1x8o?at_medium=RSS&at_campaign=rss)** · *2026-12-02*
+  - Las autoridades de California votaron a favor de retirar el nombre del fallecido astro de un aeropuerto del condado de Orange debido a comentarios racistas que hizo en 1971.
+- **[De "Digger" a "Supergirl": 10 de los mayores fracasos cinematográficos de 2026](https://www.bbc.com/mundo/articles/crx205p4ed5vo?at_medium=RSS&at_campaign=rss)** · *2026-12-02*
+  - Ni Tom Cruise, ni los superhéroes de DC, ni una nueva aventura de Star Wars lograron atraer al público que se esperaba. ¿Qué falló?
 
 ## El País — Internacional
 
-- **[Eisenkot sella un acuerdo clave para echar a Netanyahu del Gobierno en Israel](https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html)** · *2026-12-01*
-  - El pacto, con el partido de Bennett, permitirá conformar un Ejecutivo en minoría, con el apoyo de una formación ultraortodoxa y al menos una árabe. El previsible próximo primer ministro habla por vez primera con Trump
-- **[Un grupo de colonos israelíes incendia una iglesia en un pueblo palestino cristiano de Cisjordania](https://elpais.com/internacional/2026-12-01/un-grupo-de-colonos-israelies-incendia-una-iglesia-en-un-pueblo-palestino-cristiano-de-cisjordania.html)** · *2026-12-01*
-  - Los radicales intentan quemar otro templo en una localidad distinta y dejan pintadas en hebreo con frases como “Guerra religiosa” y “Cristianos, fuera de nuestro país”
-- **[Ana Peyró Llopis, primera jueza española del Tribunal Penal Internacional: “El TPI es la única oportunidad para las víctimas de que haya rendición de cuentas”](https://elpais.com/internacional/2026-12-01/ana-peyro-llopis-primera-jueza-espanola-del-tribunal-penal-internacional-el-tpi-es-la-unica-oportunidad-para-las-victimas-de-que-haya-rendicion-de-cuentas.html)** · *2026-12-01*
-  - La jurista quiere contribuir a que el organismo tenga una sola voz para fortalecerse en medio de las sanciones que le han sido impuestas por EE UU, junto a sus jueces y fiscales
+- **[El laberinto judicial de Nicolas Sarkozy](https://elpais.com/internacional/2026-12-03/el-laberinto-judicial-de-nicolas-sarkozy.html)** · *2026-12-03*
+  - Condenado a cinco años de cárcel, el expresidente francés ha sido sentenciado en otros dos procesos judiciales y tiene tres investigaciones pendientes
+- **[Marruecos impulsa su rearme con una industria de defensa propia y el apoyo de Israel](https://elpais.com/internacional/2026-12-03/marruecos-impulsa-su-rearme-con-una-industria-de-defensa-propia-y-el-apoyo-de-israel.html)** · *2026-12-03*
+  - El primer importador de armas de África pone en marcha un plan para cubrir el 40% de los arsenales de sus Fuerzas Armadas y crea cuatro núcleos de producción de drones con empresas israelíes, indias y turcas
+- **[La pena de muerte en el mundo: menos países, más víctimas](https://elpais.com/internacional/2026-10-13/la-aplicacion-de-la-pena-de-muerte-alcanza-su-nivel-mas-alto-desde-1981.html)** · *2026-12-03*
+  - La reciente suspensión de un fusilamiento en Texas reabre el debate en torno a un mecanismo penal que EE UU comparte con las dictaduras
 - **[Fuera de nuestra tierra](https://elpais.com/internacional/2026-12-01/fuera-de-nuestra-tierra.html)** · *2026-12-01*
   - Los ataques simultáneos contra dos iglesias y un monasterio cruzan una línea roja en un contexto de ataques diarios de colonos, que gozan de una impunidad prácticamente total
 - **[El peligro para la democracia no es una exageración](https://elpais.com/internacional/2026-11-29/el-peligro-para-la-democracia-no-es-una-exageracion.html)** · *2026-11-29*
@@ -47,16 +47,16 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.eldiplo.org/feed/](h
 
 ## The Conversation — Global
 
-- **[Warren Buffett, titan of the investment world, taught the power of patience in markets](https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073)** · *2026-12-01*
-  - Buffett showed that success rests on discipline and trust. His death marks the end of an era in capitalism.
-- **[Rising seas threaten ancestral sites along the Gippsland coast. This new map will help Indigenous rangers respond](https://theconversation.com/rising-seas-threaten-ancestral-sites-along-the-gippsland-coast-this-new-map-will-help-indigenous-rangers-respond-294678)** · *2026-12-01*
-  - Comparing historic aerial photos with satellite imagery shows how fast Gippsland’s coastline is changing – and which ancient sites are at risk
-- **[Food allergies have dropped by 30% since parents were advised to introduce peanuts early](https://theconversation.com/food-allergies-have-dropped-by-30-since-parents-were-advised-to-introduce-peanuts-early-296602)** · *2026-12-01*
-  - The past advice was to delay foods that could cause allergies. We now know introducing these foods early teaches babies’ immune systems that they’re safe.
-- **[Where cities flood isn’t always where the rain falls](https://theconversation.com/where-cities-flood-isnt-always-where-the-rain-falls-297145)** · *2026-12-01*
-  - The heaviest rain and worst flooding can happen miles apart. Protecting lives and infrastructure requires knowing where rain falls and where it may cause flooding.
-- **[‘100% Pure’? New scorecard ranks NZ just 75th for its relationship with nature](https://theconversation.com/100-pure-new-scorecard-ranks-nz-just-75th-for-its-relationship-with-nature-296926)** · *2026-12-01*
-  - A new UN index puts NZ well behind many European countries. But it also offers clues about how to improve the country’s relationship with nature.
+- **[Is it OK to eat red meat? Is fruit juice actually healthy? New dietary advice has the answers](https://theconversation.com/is-it-ok-to-eat-red-meat-is-fruit-juice-actually-healthy-new-dietary-advice-has-the-answers-297634)** · *2026-12-03*
+  - New dietary advice focuses on your wallet, the planet, as well as your body.
+- **[Sumatra floods, one year on: Women carry the weight of an unfinished recovery](https://theconversation.com/sumatra-floods-one-year-on-women-carry-the-weight-of-an-unfinished-recovery-297843)** · *2026-12-03*
+  - One year after Sumatra’s floods, roads are back, but homes and livelihoods remain in ruins — leaving women to carry a burden that should be shared by all.
+- **[Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too](https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335)** · *2026-12-03*
+  - New research shows how climate change is making already poor conditions worse for the factory workers who make our clothes.
+- **[Calls to remove a classic novel from the high school curriculum misconstrue the meaning of its violence](https://theconversation.com/calls-to-remove-a-classic-novel-from-the-high-school-curriculum-misconstrue-the-meaning-of-its-violence-298137)** · *2026-12-03*
+  - In Things Fall Apart, Chinua Achebe shows us how fiction can help us understand the violence of history.
+- **[Is Myanmar’s military regime gaining legitimacy from the international community?](https://theconversation.com/is-myanmars-military-regime-gaining-legitimacy-from-the-international-community-296055)** · *2026-12-03*
+  - Since Myanmar’s 2021 coup, foreign governments have given the country’s military regime the cold shoulder – but that may be changing.
 
 ## Nueva Sociedad
 
