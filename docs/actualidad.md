@@ -6,7 +6,7 @@ title: Actualidad
 
 Últimos titulares de fuentes que dictan agenda en ciencia política y geopolítica. Actualizado automáticamente cada día (vía GitHub Actions).
 
-_Última actualización: 2026-12-06 14:55 UTC_
+_Última actualización: 2026-12-07 17:57 UTC_
 
 !!! tip "Ritual mensual — #actualidad"
     El último sábado de cada mes: agarrá **un** titular de los de abajo y escribí **300 palabras** aplicándole **2 autores** del último mes que leíste. ¿Qué diría cada uno? ¿En qué chocan? No resumas la noticia — usala como caso para pensar con las herramientas que venís construyendo. Guardá el texto con el tag `#actualidad` en tu sistema de notas. Esto convierte la teoría en criterio sobre la coyuntura: el objetivo del plan no es citar a Maquiavelo, es leer el presente con él.
@@ -17,25 +17,25 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.realinstitutoelcano.
 
 ## BBC News Mundo
 
-- **[Los datos satelitales que muestran la rapidez con la que se están hundiendo algunas ciudades de África](https://www.bbc.com/mundo/articles/cwp9d84x93v0o?at_medium=RSS&at_campaign=rss)** · *2026-12-06*
-  - Un estudio revela que la subsidencia en ciudades como Lagos y Alejandría avanza más rápido de lo que se pensaba.
-- **[7 lecciones de Warren Buffett, el magnate que comenzó a invertir a los 11 años y se retiró con una fortuna de más de US$150 mil millones](https://www.bbc.com/mundo/articles/ck879lwv4g08o?at_medium=RSS&at_campaign=rss)** · *2026-12-06*
-  - Buffett desarrolló su propia forma de gestionar negocios, centrándose en inversiones a largo plazo y evitando la compra y venta rápida de acciones.
-- **[Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial](https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss)** · *2026-12-05*
-  - El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más.
-- **[Por qué no hay una palabra que signifique "por favor" en los idiomas nórdicos](https://www.bbc.com/mundo/articles/ck9qzxyp5x2xo?at_medium=RSS&at_campaign=rss)** · *2026-12-06*
-  - Que no tengan una palabra específica no significa que la corrección y los buenos modales no sean apreciados en Suecia, Finlandia, Noruega y Dinamarca.
-- **["Una tremenda decisión": la conmovedora historia de cómo el actor Ian Charleson interpretó a Hamlet mientras moría de sida](https://www.bbc.com/mundo/articles/cm62pwe23pe6o?at_medium=RSS&at_campaign=rss)** · *2026-12-06*
-  - La película "Elsinore" revive la última actuación del actor escocés, quien pasó a la historia por su papel en "Carros de Fuego".
+- **[Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela](https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss)** · *2026-12-07*
+  - Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo.
+- **[Tempest: qué se sabe del avanzado avión de combate que desarrollan Reino Unido, Italia y Japón (y por qué dicen que será el último tripulado por humanos)](https://www.bbc.com/mundo/articles/ckg5rgvyj9ljo?at_medium=RSS&at_campaign=rss)** · *2026-12-07*
+  - La futura aeronave no solo será prácticamente indetectable para los radares, sino que también podrá actuar como centro de mando para drones que la acompañen en combate.
+- **["Del eco-turismo al ego-turismo": el desplome de visitantes en Tulum y cómo este paraíso mexicano busca renovarse en plena crisis](https://www.bbc.com/mundo/articles/cj5y1xkyny3vo?at_medium=RSS&at_campaign=rss)** · *2026-12-06*
+  - El famoso destino turístico en el Caribe mexicano sufrió una fuerte crisis que tiene múltiples causas. Los tulumnenses se preguntan qué falló y qué deben corregir. Estuvimos allá.
+- **[Dejé que un agente de IA organizara mi vida y se volvió extrañamente protector conmigo](https://www.bbc.com/mundo/articles/c3x29r1750rxo?at_medium=RSS&at_campaign=rss)** · *2026-12-07*
+  - ¿Podría un agente de IA hacerme sentir como un maestro zen de la administración de mi vida? Durante un mes, le di acceso a mi tecnología y mis datos para ver qué sucedía.
+- **["La Odisea", "La bola negra" y "La invitación" dominan las nominaciones de los Globos de Oro: esta es la lista completa de candidaturas de 2027](https://www.bbc.com/mundo/articles/c54gnwnj7lp7o?at_medium=RSS&at_campaign=rss)** · *2026-12-07*
+  - Se acerca la temporada de premios de Hollywood y los Globos de Oro, que se entregan el 10 de enero en Los Ángeles, son el pistoletazo de salida. Este lunes se anunciaron las nominaciones.
 
 ## El País — Internacional
 
-- **[La relevancia de los partidos árabes expande el discurso racista en Israel](https://elpais.com/internacional/2026-12-06/la-relevancia-de-los-partidos-arabes-expande-el-discurso-racista-en-israel.html)** · *2026-12-06*
-  - Buena parte del arco político nacional trata a los 19 diputados palestinos como terroristas, apestados o socios indeseados, pero necesarios
-- **[Alejandra Torres Camprubí, abogada de Gambia contra Myanmar en La Haya: “Hemos aprendido cómo probar un genocidio”](https://elpais.com/internacional/2026-12-06/alejandra-torres-camprubi-abogada-de-gambia-contra-myanmar-en-la-haya-hemos-aprendido-como-probar-un-genocidio.html)** · *2026-12-06*
-  - La letrada estima que sin la sentencia “histórica” contra el Estado birmano sería “prácticamente imposible” que Sudáfrica gane en un futuro contra Israel
-- **[La extrema derecha se alimenta de las tesis marxistas de Gramsci en su camino hacia el poder en Alemania](https://elpais.com/internacional/2026-12-06/la-extrema-derecha-se-alimenta-de-las-tesis-marxistas-de-gramsci-en-su-camino-hacia-el-poder-en-alemania.html)** · *2026-12-06*
-  - La teoría sobre la hegemonía cultural del filósofo comunista italiano guía la estrategia de AfD para convertirse en la mayor fuerza política alemana
+- **[Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu](https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html)** · *2026-12-06*
+  - El exjefe del Estado Mayor comunica al presidente, horas antes de concluir el plazo, la formación de un Ejecutivo en minoría “de emergencia”. Cuenta con el apoyo árabe para la investidura y buscará “ampliarlo desde una posición de…
+- **[El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot](https://elpais.com/internacional/2026-12-06/el-partido-de-netanyahu-asegura-que-la-historia-juzgara-a-quienes-permitan-gobernar-a-eisenkot.html)** · *2026-12-06*
+  - El primer ministro en funciones de Israel exhorta a varios diputados del bloque opuesto a cambiar de bando y votar contra la investidura
+- **[Miedo e incertidumbre por la retirada de los ‘cascos azules’ del sur de Líbano: “Abrirá la puerta al caos”](https://elpais.com/internacional/2026-12-07/miedo-e-incertidumbre-por-la-retirada-de-los-cascos-azules-del-sur-de-libano-abrira-la-puerta-al-caos.html)** · *2026-12-07*
+  - El mandato de la misión de Unifil expira el 31 de diciembre sin reemplazo a la vista. “Somos más necesarios que nunca”, afirma el militar al mando del despligue en la zona ocupada por Israel
 - **[El ‘Watergate’ en ciernes de Donald Trump](https://elpais.com/internacional/2026-12-06/el-watergate-en-ciernes-de-donald-trump.html)** · *2026-12-06*
   - El escándalo de Nvidia, que afecta a la seguridad nacional, divide al partido republicano y alcanza de lleno a la Casa Blanca por influir en la restitución de Huang
 - **[El independentismo avanza en Taiwán](https://elpais.com/internacional/2026-12-04/el-independentismo-avanza-en-taiwan.html)** · *2026-12-04*
@@ -47,16 +47,16 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.eldiplo.org/feed/](h
 
 ## The Conversation — Global
 
-- **[Oil spills: Just because contaminants disappear doesn’t mean their toxicity does](https://theconversation.com/oil-spills-just-because-contaminants-disappear-doesnt-mean-their-toxicity-does-296239)** · *2026-12-06*
-  - An oil spill can contaminate soil and groudwater. However, some toxic contaminants still go undetected by chemical analyses.
-- **[Colombia’s peace deal is 10 years old. Its war economy never left](https://theconversation.com/colombias-peace-deal-is-10-years-old-its-war-economy-never-left-297928)** · *2026-12-06*
-  - Ten years after a historic peace agreement, Colombia’s new administration vows ‘total war’ as armed groups turn to child recruitment. True peace-building requires tacking criminal governance.
-- **[How to make holiday giving more sustainable and more joyful, too](https://theconversation.com/how-to-make-holiday-giving-more-sustainable-and-more-joyful-too-292950)** · *2026-12-06*
-  - Unwanted gifts leave behind a trail of wasted resources and greenhouse gas emissions. Instead of the price tag, we should focus on the meaningfulness of gifts.
-- **[The science of giving: How to find holiday happiness without spending more](https://theconversation.com/the-science-of-giving-how-to-find-holiday-happiness-without-spending-more-296247)** · *2026-12-06*
-  - Financial pressures may be changing how Canadians celebrate. Research suggests holiday happiness depends less on spending and more on meaningful giving.
-- **[From 19th-century swill milk to modern infant formula: Who gets access to safe and nutritious baby food?](https://theconversation.com/from-19th-century-swill-milk-to-modern-infant-formula-who-gets-access-to-safe-and-nutritious-baby-food-294110)** · *2026-12-06*
-  - The history of infant feeding cannot be told without asking whose children can have access to the protections made possible by better science and regulation.
+- **[Alone for the holidays? Here are 5 ways to embrace solitude and enjoy your own company](https://theconversation.com/alone-for-the-holidays-here-are-5-ways-to-embrace-solitude-and-enjoy-your-own-company-298081)** · *2026-12-07*
+  - Being single over the holidays doesn’t have to mean feeling lonely. Here are five ways to make the most of your time alone.
+- **[A mystery gene, a new diagnosis: how we uncovered a rare developmental disorder](https://theconversation.com/a-mystery-gene-a-new-diagnosis-how-we-uncovered-a-rare-developmental-disorder-297610)** · *2026-12-07*
+  - An international research collaboration has uncovered a genetic link that could help children with rare developmental disorders get a diagnosis.
+- **[Why climate change keeps taking a back seat to other issues](https://theconversation.com/why-climate-change-keeps-taking-a-back-seat-to-other-issues-297975)** · *2026-12-07*
+  - Why do politicians often talk about climate action as something that can wait until other problems have been addressed?
+- **[Lung cancer stigma reveals the dangers of blaming people for their illness](https://theconversation.com/lung-cancer-stigma-reveals-the-dangers-of-blaming-people-for-their-illness-297573)** · *2026-12-07*
+  - More than one in four people in Ireland think non-smokers should get priority for lung cancer treatment. Research reveals the damaging effects of stigma.
+- **[How soon should you eat after exercising? Here’s what a fitness expert wants you to know](https://theconversation.com/how-soon-should-you-eat-after-exercising-heres-what-a-fitness-expert-wants-you-to-know-297671)** · *2026-12-07*
+  - What matters most when it comes to fitness is what you eat – not when you eat it.
 
 ## Nueva Sociedad
 
