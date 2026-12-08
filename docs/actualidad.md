@@ -6,7 +6,7 @@ title: Actualidad
 
 Últimos titulares de fuentes que dictan agenda en ciencia política y geopolítica. Actualizado automáticamente cada día (vía GitHub Actions).
 
-_Última actualización: 2026-12-07 17:57 UTC_
+_Última actualización: 2026-12-08 17:28 UTC_
 
 !!! tip "Ritual mensual — #actualidad"
     El último sábado de cada mes: agarrá **un** titular de los de abajo y escribí **300 palabras** aplicándole **2 autores** del último mes que leíste. ¿Qué diría cada uno? ¿En qué chocan? No resumas la noticia — usala como caso para pensar con las herramientas que venís construyendo. Guardá el texto con el tag `#actualidad` en tu sistema de notas. Esto convierte la teoría en criterio sobre la coyuntura: el objetivo del plan no es citar a Maquiavelo, es leer el presente con él.
@@ -17,25 +17,25 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.realinstitutoelcano.
 
 ## BBC News Mundo
 
-- **[Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela](https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss)** · *2026-12-07*
-  - Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo.
-- **[Tempest: qué se sabe del avanzado avión de combate que desarrollan Reino Unido, Italia y Japón (y por qué dicen que será el último tripulado por humanos)](https://www.bbc.com/mundo/articles/ckg5rgvyj9ljo?at_medium=RSS&at_campaign=rss)** · *2026-12-07*
-  - La futura aeronave no solo será prácticamente indetectable para los radares, sino que también podrá actuar como centro de mando para drones que la acompañen en combate.
-- **["Del eco-turismo al ego-turismo": el desplome de visitantes en Tulum y cómo este paraíso mexicano busca renovarse en plena crisis](https://www.bbc.com/mundo/articles/cj5y1xkyny3vo?at_medium=RSS&at_campaign=rss)** · *2026-12-06*
-  - El famoso destino turístico en el Caribe mexicano sufrió una fuerte crisis que tiene múltiples causas. Los tulumnenses se preguntan qué falló y qué deben corregir. Estuvimos allá.
-- **[Dejé que un agente de IA organizara mi vida y se volvió extrañamente protector conmigo](https://www.bbc.com/mundo/articles/c3x29r1750rxo?at_medium=RSS&at_campaign=rss)** · *2026-12-07*
-  - ¿Podría un agente de IA hacerme sentir como un maestro zen de la administración de mi vida? Durante un mes, le di acceso a mi tecnología y mis datos para ver qué sucedía.
-- **["La Odisea", "La bola negra" y "La invitación" dominan las nominaciones de los Globos de Oro: esta es la lista completa de candidaturas de 2027](https://www.bbc.com/mundo/articles/c54gnwnj7lp7o?at_medium=RSS&at_campaign=rss)** · *2026-12-07*
-  - Se acerca la temporada de premios de Hollywood y los Globos de Oro, que se entregan el 10 de enero en Los Ángeles, son el pistoletazo de salida. Este lunes se anunciaron las nominaciones.
+- **["El gobierno está apoyando el terrorismo judío": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos](https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss)** · *2026-12-08*
+  - Excomandantes israelíes voluntarios están intentando detener los ataques contra los palestinos que recolectan aceitunas tras el aumento de la violencia de los colonos este año. Estuvimos allí.
+- **[La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial](https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss)** · *2026-12-08*
+  - Los opositores intentaron impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt, en Alemania oriental, pero los legisladores finalmente votaron a favor de que su líder, Ulrich Siegmund, se convirtiera en primer ministro…
+- **[Quién es Luis Carlos Rúa, el senador colombiano que se disfraza de elefante blanco y al que la revista Time considera una "estrella emergente"](https://www.bbc.com/mundo/articles/ckd71xdq5pleo?at_medium=RSS&at_campaign=rss)** · *2026-12-08*
+  - Luis Carlos Rúa obtuvo un escaño en el Senado colombiano gracias a las denuncias que hace disfrazado de elefante blanco. Hablamos con él.
+- **["Felicítenme por mis 500 rechazos laborales": ¿por qué hay gente que comparte sus fracasos en LinkedIn?](https://www.bbc.com/mundo/articles/ckqx5djw5zjwo?at_medium=RSS&at_campaign=rss)** · *2026-12-08*
+  - LinkedIn ha sido durante mucho tiempo una plataforma donde los usuarios muestran sus éxitos profesionales y logros. Pero cada vez más personas parecen usarla para hablar abiertamente sobre el agotamiento, el rechazo y otras dificultades…
+- **["Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad"](https://www.bbc.com/mundo/articles/c61wr4lr94jwo?at_medium=RSS&at_campaign=rss)** · *2026-12-07*
+  - Sophie es una de las personas jóvenes, cada vez más numerosas, a las que se les ha diagnosticado cáncer de intestino.
 
 ## El País — Internacional
 
-- **[Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu](https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html)** · *2026-12-06*
-  - El exjefe del Estado Mayor comunica al presidente, horas antes de concluir el plazo, la formación de un Ejecutivo en minoría “de emergencia”. Cuenta con el apoyo árabe para la investidura y buscará “ampliarlo desde una posición de…
-- **[El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot](https://elpais.com/internacional/2026-12-06/el-partido-de-netanyahu-asegura-que-la-historia-juzgara-a-quienes-permitan-gobernar-a-eisenkot.html)** · *2026-12-06*
-  - El primer ministro en funciones de Israel exhorta a varios diputados del bloque opuesto a cambiar de bando y votar contra la investidura
-- **[Miedo e incertidumbre por la retirada de los ‘cascos azules’ del sur de Líbano: “Abrirá la puerta al caos”](https://elpais.com/internacional/2026-12-07/miedo-e-incertidumbre-por-la-retirada-de-los-cascos-azules-del-sur-de-libano-abrira-la-puerta-al-caos.html)** · *2026-12-07*
-  - El mandato de la misión de Unifil expira el 31 de diciembre sin reemplazo a la vista. “Somos más necesarios que nunca”, afirma el militar al mando del despligue en la zona ocupada por Israel
+- **[La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt](https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html)** · *2026-12-08*
+  - El candidato radical Ulrich Siegmund formará gobierno en ese ‘land’, al fallar el cordón sanitario del resto de los partidos
+- **[Los partidos alemanes reciben con estupor al primer Gobierno de AfD: “Es el momento de la catástrofe”](https://elpais.com/internacional/2026-12-08/los-partidos-alemanes-reciben-con-estupor-al-primer-gobierno-de-afd-es-el-momento-de-la-catastrofe.html)** · *2026-12-08*
+  - El canciller Friedrich Merz califica de “profundo punto de inflexión para Alemania” la llegada al poder de la extrema derecha
+- **[Eisenkot inicia el tortuoso camino para asegurarse la investidura en Israel](https://elpais.com/internacional/2026-12-07/eisenkot-inicia-el-tortuoso-camino-para-asegurarse-la-investidura-en-israel.html)** · *2026-12-07*
+  - Unos pocos diputados de su bloque se plantean votar en contra o dimitir, por rechazo a los pactos con ultraortodoxos o árabes
 - **[El ‘Watergate’ en ciernes de Donald Trump](https://elpais.com/internacional/2026-12-06/el-watergate-en-ciernes-de-donald-trump.html)** · *2026-12-06*
   - El escándalo de Nvidia, que afecta a la seguridad nacional, divide al partido republicano y alcanza de lleno a la Casa Blanca por influir en la restitución de Huang
 - **[El independentismo avanza en Taiwán](https://elpais.com/internacional/2026-12-04/el-independentismo-avanza-en-taiwan.html)** · *2026-12-04*
@@ -47,16 +47,16 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.eldiplo.org/feed/](h
 
 ## The Conversation — Global
 
-- **[Alone for the holidays? Here are 5 ways to embrace solitude and enjoy your own company](https://theconversation.com/alone-for-the-holidays-here-are-5-ways-to-embrace-solitude-and-enjoy-your-own-company-298081)** · *2026-12-07*
-  - Being single over the holidays doesn’t have to mean feeling lonely. Here are five ways to make the most of your time alone.
-- **[A mystery gene, a new diagnosis: how we uncovered a rare developmental disorder](https://theconversation.com/a-mystery-gene-a-new-diagnosis-how-we-uncovered-a-rare-developmental-disorder-297610)** · *2026-12-07*
-  - An international research collaboration has uncovered a genetic link that could help children with rare developmental disorders get a diagnosis.
-- **[Why climate change keeps taking a back seat to other issues](https://theconversation.com/why-climate-change-keeps-taking-a-back-seat-to-other-issues-297975)** · *2026-12-07*
-  - Why do politicians often talk about climate action as something that can wait until other problems have been addressed?
-- **[Lung cancer stigma reveals the dangers of blaming people for their illness](https://theconversation.com/lung-cancer-stigma-reveals-the-dangers-of-blaming-people-for-their-illness-297573)** · *2026-12-07*
-  - More than one in four people in Ireland think non-smokers should get priority for lung cancer treatment. Research reveals the damaging effects of stigma.
-- **[How soon should you eat after exercising? Here’s what a fitness expert wants you to know](https://theconversation.com/how-soon-should-you-eat-after-exercising-heres-what-a-fitness-expert-wants-you-to-know-297671)** · *2026-12-07*
-  - What matters most when it comes to fitness is what you eat – not when you eat it.
+- **[Four injuries avid pickleball players should watch out for](https://theconversation.com/four-injuries-avid-pickleball-players-should-watch-out-for-297715)** · *2026-12-08*
+  - The sport’s growing popularity has also seen a surge in injuries.
+- **[Recent arrests suggest far-right terrorism may be on the rise in Northern Ireland](https://theconversation.com/recent-arrests-suggest-far-right-terrorism-may-be-on-the-rise-in-northern-ireland-298314)** · *2026-12-08*
+  - Arrests in Bangor and the Shankill area of Belfast were related to right-wing terror plots.
+- **[AfD takes power in Saxony: here’s what first far-right victory since 1945 means for Germany and Europe](https://theconversation.com/afd-takes-power-in-saxony-heres-what-first-far-right-victory-since-1945-means-for-germany-and-europe-298644)** · *2026-12-08*
+  - The election of an Alternative für Deutschland government in Saxony-Anhalt a watershed moment for German politics.
+- **[Who is responsible when AI gives Canadians bad investment advice?](https://theconversation.com/who-is-responsible-when-ai-gives-canadians-bad-investment-advice-296113)** · *2026-12-08*
+  - AI can offer seemingly personalized investment advice, but Canadians may have little recourse if a chatbot’s recommendations lead to financial losses.
+- **[Man Utd protests: what angry fans can learn from football’s food bank movement](https://theconversation.com/man-utd-protests-what-angry-fans-can-learn-from-footballs-food-bank-movement-298553)** · *2026-12-08*
+  - Football protests often hit a wall. But fan-led food banks show how supporters can put rivalries aside to build real community support.
 
 ## Nueva Sociedad
 
