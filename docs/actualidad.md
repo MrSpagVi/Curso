@@ -6,49 +6,40 @@ title: Actualidad
 
 Últimos titulares de fuentes que dictan agenda en ciencia política y geopolítica. Actualizado automáticamente cada día (vía GitHub Actions).
 
-_Última actualización: 2026-12-09 19:44 UTC_
+_Última actualización: 2026-12-10 21:40 UTC_
 
 !!! tip "Ritual mensual — #actualidad"
     El último sábado de cada mes: agarrá **un** titular de los de abajo y escribí **300 palabras** aplicándole **2 autores** del último mes que leíste. ¿Qué diría cada uno? ¿En qué chocan? No resumas la noticia — usala como caso para pensar con las herramientas que venís construyendo. Guardá el texto con el tag `#actualidad` en tu sistema de notas. Esto convierte la teoría en criterio sobre la coyuntura: el objetivo del plan no es citar a Maquiavelo, es leer el presente con él.
 
 ## Real Instituto Elcano
 
-- **[Reflexiones desde la UE para una transición justa en el Mediterráneo](https://www.realinstitutoelcano.org/analisis/reflexiones-desde-la-ue-para-una-transicion-justa-en-el-mediterraneo/)** · *2026-12-09*
-  - Mensajes clave[1] Análisis Introducción Alcanzar los objetivos de descarbonización euromediterráneos requerirá reformas de calado en el sector energético, así como mejoras institucionales y de las infraestructuras. El cumplimiento de estos…
-- **[Israel, un nuevo gobierno para una vieja política](https://www.realinstitutoelcano.org/comentarios/israel-un-nuevo-gobierno-para-una-vieja-politica/)** · *2026-12-03*
-  - Sin descartar sorpresas de última hora, Gadi Eisenkot se acerca paso a paso al momento en el que cumplirá su sueño político de convertirse en primer ministro, encabezando el trigésimo octavo gobierno de la historia de Israel. Un momento…
-- **[El caso Nvidia: un poder tecnológico personalista y Nasdaq-céntrico](https://www.realinstitutoelcano.org/comentarios/el-caso-nvidia-un-poder-tecnologico-personalista-y-nasdaq-centrico/)** · *2026-12-02*
-  - Las últimas semanas permiten observar las primeras decisiones del presidente Donald Trump tras las elecciones de mitad de mandato, la primera etapa de su gestión sin ninguna candidatura futura en juego para él. Esas decisiones apuntan a un…
-- **[Cómo caen los gigantes de la bolsa: medio siglo de relevos en la cima](https://www.realinstitutoelcano.org/comentarios/como-caen-los-gigantes-de-la-bolsa-medio-siglo-de-relevos-en-la-cima/)** · *2026-12-01*
-  - La concentración sectorial como norma histórica Durante el último medio siglo, la cima de la bolsa ha reflejado el sector económico dominante en cada época. Al tomar capturas periódicas de la élite bursátil mundial desde 1980, emerge una…
-- **[Repensar las relaciones entre la UE y el sur global](https://www.realinstitutoelcano.org/comentarios/repensar-las-relaciones-entre-la-ue-y-el-sur-global/)** · *2026-11-30*
-  - El 29 de octubre de 2026, la Fundación Friedrich Ebert (FES) y el Real Instituto Elcano organizaron un&#160;diálogo hispano-alemán sobre las relaciones entre la Unión Europea (UE) y el sur global. Teniendo como base trabajos previos de…
+_Sin datos en esta ejecución. Visitar fuente: [https://www.realinstitutoelcano.org/feed/](https://www.realinstitutoelcano.org/feed/)_
 
 ## BBC News Mundo
 
-- **["Tememos por nuestra vida": los cubanos expulsados por EE.UU. que viven en un limbo en República Centroafricana](https://www.bbc.com/mundo/articles/cjwy5202xv92o?at_medium=RSS&at_campaign=rss)** · *2026-12-09*
-  - Ocho cubanos fueron entrevistados por la BBC después de que fueran expulsados desde EE.UU. a varios países africanos. Dicen que están en un "limbo jurídico".
-- **[Irán entra en confinamiento con cierre de escuelas y oficinas por un brote de gripe y escasez de combustible](https://www.bbc.com/mundo/articles/c6wy92e1v297o?at_medium=RSS&at_campaign=rss)** · *2026-12-09*
-  - Los líderes iraníes han advertido a la población de que este invierno será peor debido a los ataques estadounidenses contra sus infraestructuras de gas.
-- **[Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945](https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss)** · *2026-12-08*
-  - Nacido en un pueblo cercano a Berlín poco después de la reunificación alemana, Ulrich Siegmund militó en la centroderecha y vendió fragancias para comercios antes de ganar por primera vez una elecciones estatales para la AfD.
-- **[Mi hijo murió por los consejos de la IA: la preocupación de padres y médicos por diagnósticos que parecen convincentes](https://www.bbc.com/mundo/articles/cwdd1pjnz1j0o?at_medium=RSS&at_campaign=rss)** · *2026-12-09*
-  - Las familias de dos adolescentes quieren crear conciencia sobre los riesgos a los que se pueden enfrentar los jóvenes si tratan a la IA como una amiga, mentora o terapeuta.
-- **[Por qué los españoles se besan tanto en público](https://www.bbc.com/mundo/articles/cqm262mvk44zo?at_medium=RSS&at_campaign=rss)** · *2026-12-09*
-  - En España, besarse en público es algo habitual. Sin embargo, la naturalidad con la que se vive el afecto en público en este país revela una sorprendente historia de represión y rebeldía.
+- **[Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en reemplazo de Netanyahu tras ganar la votación en el Parlamento](https://www.bbc.com/mundo/articles/c5rmg0ewwl11o?at_medium=RSS&at_campaign=rss)** · *2026-12-10*
+  - La investidura de Eisenkot pone fin al último mandato de Netanyahu, el primer ministro que más tiempo ha permanecido en el poder en Israel.
+- **[Quién es Gadi Eisenkot, el general retirado que perdió un hijo en Gaza y ahora releva a Netanyahu como primer ministro de Israel](https://www.bbc.com/mundo/articles/cm4gnjx0g7ypo?at_medium=RSS&at_campaign=rss)** · *2026-12-10*
+  - Apenas cuatro años después de entrar en política, el exjefe del Estado Mayor del ejército israelí fue investido este jueves por el Parlamento israelí como primer ministro.
+- **[Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México](https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss)** · *2026-12-10*
+  - Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país.
+- **["Vivo para pagar el alquiler y ahora me tengo que mudar a un lugar más barato": los profesores universitarios que sufren los recortes del gobierno de Milei](https://www.bbc.com/mundo/articles/c6174z5q5q4do?at_medium=RSS&at_campaign=rss)** · *2026-12-10*
+  - Desde la asunción del economista libertario, autoridades universitarias, docentes y estudiantes han reclamado más recursos para las casas de estudio, que figuran entre las más prestigiosas de América Latina.
+- **[Las ingeniosas mantas con las que se busca frenar la creciente amenaza de los socavones en el Ártico](https://www.bbc.com/mundo/articles/cmp3vp53kdwqo?at_medium=RSS&at_campaign=rss)** · *2026-12-10*
+  - Los socavones pueden causar estragos, ya que no solo destruyen infraestructuras sino que liberan toxinas, patógenos y gases de efecto invernadero que calientan aún más el clima.
 
 ## El País — Internacional
 
-- **[Eisenkot sella un pacto con un partido ultraortodoxo que aumenta sus opciones de desbancar este jueves a Netanyahu](https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html)** · *2026-12-09*
-  - El acuerdo da en principio al ex jefe del Estado Mayor la mayoría simple que necesita en la votación de confianza en el Parlamento israelí. La Cámara deroga una ley clave de la controvertida reforma judicial que motivó las mayores…
-- **[Conservadores y socialistas reafirman su alianza en la Eurocámara tras la llegada de los ultras al poder en Alemania](https://elpais.com/internacional/2026-12-09/conservadores-y-socialistas-reafirman-su-alianza-en-la-eurocamara-tras-la-llegada-de-los-ultras-al-poder-en-alemania.html)** · *2026-12-09*
-  - Roberta Metsola repite por tercera vez como presidenta del Parlamento con el apoyo de la coalición centrista
-- **[Hezbolá redobla su desafío al Gobierno de Líbano entre temores de nuevos enfrentamientos violentos](https://elpais.com/internacional/2026-12-09/hezbola-redobla-su-desafio-al-gobierno-de-libano-entre-temores-de-nuevos-enfrentamientos-violentos.html)** · *2026-12-09*
-  - Las protestas contra la decisión del Gobierno de juzgar al grupo chií por su actividad militar entran en la segunda semana entre temores de enfrentamientos violentos
+- **[Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu](https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html)** · *2026-12-10*
+  - El exjefe del Estado Mayor supera el voto de confianza en el Parlamento con 58 votos a favor, por 50 en contra, y gobernará en minoría
+- **[Gadi Eisenkot, un general pragmático para reconducir Israel](https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html)** · *2026-12-10*
+  - El exjefe del Estado Mayor llega al poder con mucho más bagaje militar que político y con la intención de “sanar” el país gracias a su imagen de temple y diálogo
+- **[Línea dura en defensa y control sobre los colonos violentos, objetivos del nuevo Gobierno de Eisenkot](https://elpais.com/internacional/2026-12-10/los-principios-del-gobierno-de-eisenkot-linea-dura-en-defensa-y-mas-control-sobre-los-asentamientos-y-los-colonos-violentos.html)** · *2026-12-10*
+  - El acuerdo de coalición no incluye referencia alguna a un futuro diálogo de paz con los palestinos y apenas menciona Gaza
+- **[Victoria de AfD en Sajonia-Anhalt: no estamos en 1933, pero da miedo](https://elpais.com/internacional/2026-12-10/victoria-de-afd-en-sajonia-anhalt-no-estamos-en-1933-pero-da-miedo.html)** · *2026-12-10*
+  - La llegada de Hitler al poder se ha convertido en una obsesión de los historiadores por sus paralelismos con el presente
 - **[Lecciones alemanas sobre Vox](https://elpais.com/internacional/2026-12-09/lecciones-alemanas-sobre-vox.html)** · *2026-12-09*
   - Los partidos de centro germanos se echan las manos a la cabeza por la llegada de AfD al poder: en España llevamos años blanqueando a Vox y el PP les está abriendo las puertas del Gobierno
-- **[El ‘Watergate’ en ciernes de Donald Trump](https://elpais.com/internacional/2026-12-06/el-watergate-en-ciernes-de-donald-trump.html)** · *2026-12-06*
-  - El escándalo de Nvidia, que afecta a la seguridad nacional, divide al partido republicano y alcanza de lleno a la Casa Blanca por influir en la restitución de Huang
 
 ## Le Monde Diplomatique (Cono Sur)
 
@@ -56,16 +47,16 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.eldiplo.org/feed/](h
 
 ## The Conversation — Global
 
-- **[How the Federal Reserve’s rate hike will affect your borrowing, from credit cards to mortgages](https://theconversation.com/how-the-federal-reserves-rate-hike-will-affect-your-borrowing-from-credit-cards-to-mortgages-298674)** · *2026-12-09*
-  - Recent inflation reports have been running hotter than the Federal Reserve would like, and it’s expected to hike rates further in 2027.
-- **[Switching your bank account is still a pain in Australia. In the UK, it can be done in 7 days](https://theconversation.com/switching-your-bank-account-is-still-a-pain-in-australia-in-the-uk-it-can-be-done-in-7-days-295454)** · *2026-12-09*
-  - Complexity and the hassle of paperwork stop Australians from switching to another bank – even when it could save them thousands.
-- **[Why kids with ADHD are more likely to get injured, and what to do about it](https://theconversation.com/why-kids-with-adhd-are-more-likely-to-get-injured-and-what-to-do-about-it-290242)** · *2026-12-09*
-  - Kids with attention deficit-hyperactivity disorder, or ADHD, may be clumsier, more driven to take risks, and less able to think through the consequences.
-- **[Extremely hot, extremely dry: why emerging ‘hot droughts’ are bad news for Australia’s environment](https://theconversation.com/extremely-hot-extremely-dry-why-emerging-hot-droughts-are-bad-news-for-australias-environment-297647)** · *2026-12-09*
-  - Hot droughts emerge when extreme heat overlaps with extreme dry conditions. For many plant and animal species, they are near intolerable.
-- **[Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong](https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471)** · *2026-12-09*
-  - Hong Kong has been subject to an Orwellian purge: a whole-of-society campaign to try to remove Tiananmen memory from the collective consciousness.
+- **[Chalmers says $13.2 billion in net savings in budget update targets infrastructure, home batteries and NDIS](https://theconversation.com/chalmers-says-13-2-billion-in-net-savings-in-budget-update-targets-infrastructure-home-batteries-and-ndis-298504)** · *2026-12-10*
+  - Most of the savings will be pushed out into future years.
+- **[Mark Carney should fund global Canadian studies to strengthen ‘Brand Canada’](https://theconversation.com/mark-carney-should-fund-global-canadian-studies-to-strengthen-brand-canada-298460)** · *2026-12-10*
+  - If the federal government can invest more than $1.7 billion over 12 years to attract foreign and expat researchers to Canada, it can find funds to support international scholarly work on Canada.
+- **[Older LGBTQ+ people face twice the risk of abuse – prevention should be a priority](https://theconversation.com/older-lgbtq-people-face-twice-the-risk-of-abuse-prevention-should-be-a-priority-298119)** · *2026-12-10*
+  - Many rainbow elders report identity-based harm in healthcare, aged residential care and social services, including dehumanising treatment of people living with HIV.
+- **[‘It’s not fair!’: how to respond to your child’s meltdown in public](https://theconversation.com/its-not-fair-how-to-respond-to-your-childs-meltdown-in-public-297492)** · *2026-12-10*
+  - In the weeks before Christmas, shopping centres are more crowded and routines are disrupted. This can lead to more crying, screaming and outbursts from kids.
+- **[Lead levels in the blood of Port Pirie children are rising. Any smelter bailout must tackle this issue](https://theconversation.com/lead-levels-in-the-blood-of-port-pirie-children-are-rising-any-smelter-bailout-must-tackle-this-issue-298357)** · *2026-12-10*
+  - Port Pirie’s lead smelter is a major employer – but the problem of lead pollution has not been solved.
 
 ## Nueva Sociedad
 
