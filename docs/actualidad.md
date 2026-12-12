@@ -6,40 +6,49 @@ title: Actualidad
 
 Últimos titulares de fuentes que dictan agenda en ciencia política y geopolítica. Actualizado automáticamente cada día (vía GitHub Actions).
 
-_Última actualización: 2026-12-11 22:41 UTC_
+_Última actualización: 2026-12-12 21:19 UTC_
 
 !!! tip "Ritual mensual — #actualidad"
     El último sábado de cada mes: agarrá **un** titular de los de abajo y escribí **300 palabras** aplicándole **2 autores** del último mes que leíste. ¿Qué diría cada uno? ¿En qué chocan? No resumas la noticia — usala como caso para pensar con las herramientas que venís construyendo. Guardá el texto con el tag `#actualidad` en tu sistema de notas. Esto convierte la teoría en criterio sobre la coyuntura: el objetivo del plan no es citar a Maquiavelo, es leer el presente con él.
 
 ## Real Instituto Elcano
 
-_Sin datos en esta ejecución. Visitar fuente: [https://www.realinstitutoelcano.org/feed/](https://www.realinstitutoelcano.org/feed/)_
+- **[Reflexiones desde la UE para una transición justa en el Mediterráneo](https://www.realinstitutoelcano.org/analisis/reflexiones-desde-la-ue-para-una-transicion-justa-en-el-mediterraneo/)** · *2026-12-09*
+  - Mensajes clave[1] Análisis Introducción Alcanzar los objetivos de descarbonización euromediterráneos requerirá reformas de calado en el sector energético, así como mejoras institucionales y de las infraestructuras. El cumplimiento de estos…
+- **[Israel, un nuevo gobierno para una vieja política](https://www.realinstitutoelcano.org/comentarios/israel-un-nuevo-gobierno-para-una-vieja-politica/)** · *2026-12-03*
+  - Sin descartar sorpresas de última hora, Gadi Eisenkot se acerca paso a paso al momento en el que cumplirá su sueño político de convertirse en primer ministro, encabezando el trigésimo octavo gobierno de la historia de Israel. Un momento…
+- **[El caso Nvidia: un poder tecnológico personalista y Nasdaq-céntrico](https://www.realinstitutoelcano.org/comentarios/el-caso-nvidia-un-poder-tecnologico-personalista-y-nasdaq-centrico/)** · *2026-12-02*
+  - Las últimas semanas permiten observar las primeras decisiones del presidente Donald Trump tras las elecciones de mitad de mandato, la primera etapa de su gestión sin ninguna candidatura futura en juego para él. Esas decisiones apuntan a un…
+- **[Cómo caen los gigantes de la bolsa: medio siglo de relevos en la cima](https://www.realinstitutoelcano.org/comentarios/como-caen-los-gigantes-de-la-bolsa-medio-siglo-de-relevos-en-la-cima/)** · *2026-12-01*
+  - La concentración sectorial como norma histórica Durante el último medio siglo, la cima de la bolsa ha reflejado el sector económico dominante en cada época. Al tomar capturas periódicas de la élite bursátil mundial desde 1980, emerge una…
+- **[Repensar las relaciones entre la UE y el sur global](https://www.realinstitutoelcano.org/comentarios/repensar-las-relaciones-entre-la-ue-y-el-sur-global/)** · *2026-11-30*
+  - El 29 de octubre de 2026, la Fundación Friedrich Ebert (FES) y el Real Instituto Elcano organizaron un&#160;diálogo hispano-alemán sobre las relaciones entre la Unión Europea (UE) y el sur global. Teniendo como base trabajos previos de…
 
 ## BBC News Mundo
 
-- **[Qué es la Operación Enjambre, la ofensiva del gobierno de Sheinbaum contra la narcopolítica que ya deja 138 funcionarios arrestados en México](https://www.bbc.com/mundo/articles/c6evrl8vdzkro?at_medium=RSS&at_campaign=rss)** · *2026-12-11*
-  - Decenas de funcionarios han sido detenidos como parte de la iniciativa del gobierno de Claudia Sheinbaum para romper el nexo corrupto del crimen organizado con autoridades locales en México.
-- **["Un monstruo dopado con esteroides": cómo el 'super El Niño' más fuerte jamás registrado está cambiando lo que sabemos sobre el clima](https://www.bbc.com/mundo/articles/cm2klynd5gpdo?at_medium=RSS&at_campaign=rss)** · *2026-12-11*
-  - Un fenómeno descomunal, un monstruo en esteroides. ¿Está el cambio climático haciendo más fuerte a El Niño? Expertos lo debaten.
-- **[4 consejos de expertos para protegerte del "apocalipsis de hackeos" impulsado por la IA](https://www.bbc.com/mundo/articles/c6wy0lpxyl9jo?at_medium=RSS&at_campaign=rss)** · *2026-12-11*
-  - Gracias a la IA, los sistemas que han permitido que nuestro mundo funcione sin grandes sobresaltos durante décadas están empezando a resquebrajarse. Te ofrecemos 4 consejos prácticos para que estés preparado.
-- **[Muere Punch, el mono que se hizo viral por abrazar un peluche tras ser abandonado por su madre](https://www.bbc.com/mundo/articles/c65y1zn090v4o?at_medium=RSS&at_campaign=rss)** · *2026-12-11*
-  - Según los responsables del zoológico japonés donde nació, el animal murió a causa de una infección.
-- **["El día que murió la música": el verdadero significado de "American Pie", la críptica canción del fallecido Don McLean](https://www.bbc.com/mundo/articles/cqrkg5dvr1yvo?at_medium=RSS&at_campaign=rss)** · *2026-12-11*
-  - La letra de la canción desató una intensa especulación, pero McLean reveló sus secretos hace varios años
+- **["Es más fácil imaginar el fin del mundo que el fin del capitalismo": el activista medioambiental para el que la protesta pacífica ya no es suficiente](https://www.bbc.com/mundo/articles/c6regpx42zd8o?at_medium=RSS&at_campaign=rss)** · *2026-12-12*
+  - Deportado por Francia y vetado por Reino Unido, el académico y activista sueco Andreas Malm aboga por la idea controversial de que los grupos ambientalistas incorporen actos de sabotaje contra instalaciones o bienes que sirvan a la…
+- **["Es una catástrofe": al menos 11 muertos y cerca de 1.800 heridos tras una serie de explosiones en una fábrica de municiones en Serbia](https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss)** · *2026-12-12*
+  - Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos.
+- **[Giana Monami, la doctora que examina científicamente los milagros del santuario de Lourdes](https://www.bbc.com/mundo/articles/c539gd1dddj3o?at_medium=RSS&at_campaign=rss)** · *2026-12-12*
+  - La doctora italiana Giana Monami se dedica a aplicar la ciencia para poner a prueba las afirmaciones de curaciones instantáneas, inexplicables y permanentes.
+- **[Esta psiquiatra condenada por asesinato escapó de prisión haciéndose pasar por su hija... después desapareció](https://www.bbc.com/mundo/articles/cqn0dnyk44x8o?at_medium=RSS&at_campaign=rss)** · *2026-12-12*
+  - Jessica Lancini cumplía una condena de 30 años de prisión cerca de Bruselas por el asesinato de su marido en 2019.
+- **[Gene Savoy, el "verdadero Indiana Jones" que descubrió Vilcabamba, el refugio del último rey inca](https://www.bbc.com/mundo/articles/cly8k34d2vvo?at_medium=RSS&at_campaign=rss)** · *2026-12-12*
+  - En 1911, un profesor estadounidense afirmó haber descubierto la antigua fortaleza de montaña del último rey inca. 53 años después, otro explorador demostró que estaba equivocado.
 
 ## El País — Internacional
 
-- **[Lecornu supera dos mociones de censura gracias al apoyo de Le Pen y encarrila la aprobación del Presupuesto](https://elpais.com/internacional/2026-12-11/lecornu-supera-dos-mociones-de-censura-gracias-al-apoyo-de-marine-le-pen.html)** · *2026-12-11*
-  - El primer ministro francés logra el visto bueno a la primera parte de las cuentas públicas y anuncia que recurrirá a otro decreto para que el resto vea la luz
-- **[Trump anuncia una tregua entre Rusia y Ucrania por Navidad](https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html)** · *2026-12-11*
-  - Moscú y Kiev confirman el alto el fuego, que se extendería del 31 de diciembre al 2 de enero, y del 6 al 8 de enero
-- **[Israel reinstaurará los arrestos administrativos de judíos para combatir la violencia de los colonos en Cisjordania](https://elpais.com/internacional/2026-12-11/israel-reinstaurara-los-arrestos-administrativos-de-judios-para-combatir-la-violencia-de-los-colonos-en-cisjordania.html)** · *2026-12-11*
-  - El nuevo ministro de Defensa apunta a una política de “continuidad” en Gaza respecto a la ‘era Netanyahu’. Los bombardeos en la Franja causan ocho muertos durante la jornada
+- **[Más de 1.600 heridos y al menos 11 muertos por varias explosiones en una fábrica de munición en Serbia](https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html)** · *2026-12-12*
+  - El Gobierno no descarta que haya sido un sabotaje a la instalación militar
+- **[Estonia convive con la creciente amenaza rusa en dos frentes: la escalada militar y la estrategia híbrida de sabotajes y espionajes](https://elpais.com/internacional/2026-12-12/estonia-convive-con-la-creciente-amenaza-rusa-en-dos-frentes-la-escalada-militar-y-la-estrategia-hibrida-de-sabotajes-y-espionajes.html)** · *2026-12-12*
+  - La república báltica, convencida de que el Kremlin quiere utilizarla para “romper la OTAN”, forra de alambradas su frontera y elabora estrategias para combatir una guerra que quiere evitar
+- **[La guerra cultural del azulejo estalla en el Magreb](https://elpais.com/internacional/historias-de-corresponsal/2026-12-12/la-guerra-cultural-del-azulejo-estalla-en-el-magreb.html)** · *2026-12-12*
+  - Marruecos acusa a Argelia de “piratería” por registrar en la Unesco los mosaicos de ‘zelliges’ esmaltados que decoran monumentos como la Alhambra
+- **[Poco pueden esperar de Eisenkot los palestinos](https://elpais.com/internacional/2026-12-12/que-le-espera-a-palestina-con-el-nuevo-gobierno-israeli.html)** · *2026-12-12*
+  - El pacto que ha aupado a Eisenkot como nuevo primer ministro augura pocos cambios en los territorios ocupados
 - **[Victoria de AfD en Sajonia-Anhalt: no estamos en 1933, pero da miedo](https://elpais.com/internacional/2026-12-10/victoria-de-afd-en-sajonia-anhalt-no-estamos-en-1933-pero-da-miedo.html)** · *2026-12-10*
   - La llegada de Hitler al poder se ha convertido en una obsesión de los historiadores por sus paralelismos con el presente
-- **[Lecciones alemanas sobre Vox](https://elpais.com/internacional/2026-12-09/lecciones-alemanas-sobre-vox.html)** · *2026-12-09*
-  - Los partidos de centro germanos se echan las manos a la cabeza por la llegada de AfD al poder: en España llevamos años blanqueando a Vox y el PP les está abriendo las puertas del Gobierno
 
 ## Le Monde Diplomatique (Cono Sur)
 
@@ -53,7 +62,7 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.eldiplo.org/feed/](h
   - A report has revealed that health inequality alone costs England £100 billion every year.
 - **[A spoken-word performance has won the Turner prize – why that matters for the future of art](https://theconversation.com/a-spoken-word-performance-has-won-the-turner-prize-why-that-matters-for-the-future-of-art-299033)** · *2026-12-11*
   - For a vocal performance to win in a prize about visual art is an interesting choice that could signal where the wider British art scene could be heading.
-- **[Tyson Fury v Anthony Joshua: why the biggest British boxing match in years isn’t on pay-per-view](https://theconversation.com/tyson-fury-v-anthony-joshua-why-the-biggest-british-boxing-match-in-years-isnt-on-pay-per-view-298654)** · *2026-12-11*
+- **[Tyson Fury v Anthony Joshua: why the biggest British boxing match in years wasn’t on pay-per-view](https://theconversation.com/tyson-fury-v-anthony-joshua-why-the-biggest-british-boxing-match-in-years-wasnt-on-pay-per-view-298654)** · *2026-12-11*
   - The fight could be on for a new business model.
 - **[The UK has banned Eritreans from visiting – it’s a classic case of ‘visa diplomacy’](https://theconversation.com/the-uk-has-banned-eritreans-from-visiting-its-a-classic-case-of-visa-diplomacy-298991)** · *2026-12-11*
   - Eritreans are the most common nationality crossing the Channel in small boats.
