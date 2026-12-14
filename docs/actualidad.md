@@ -6,7 +6,7 @@ title: Actualidad
 
 Últimos titulares de fuentes que dictan agenda en ciencia política y geopolítica. Actualizado automáticamente cada día (vía GitHub Actions).
 
-_Última actualización: 2026-12-13 20:39 UTC_
+_Última actualización: 2026-12-14 23:58 UTC_
 
 !!! tip "Ritual mensual — #actualidad"
     El último sábado de cada mes: agarrá **un** titular de los de abajo y escribí **300 palabras** aplicándole **2 autores** del último mes que leíste. ¿Qué diría cada uno? ¿En qué chocan? No resumas la noticia — usala como caso para pensar con las herramientas que venís construyendo. Guardá el texto con el tag `#actualidad` en tu sistema de notas. Esto convierte la teoría en criterio sobre la coyuntura: el objetivo del plan no es citar a Maquiavelo, es leer el presente con él.
@@ -17,25 +17,25 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.realinstitutoelcano.
 
 ## BBC News Mundo
 
-- **[Nicosia, la última capital del mundo que sigue dividida y separada por alambres de púas y torres de vigilancia](https://www.bbc.com/mundo/articles/c5vgjzk3d0nmo?at_medium=RSS&at_campaign=rss)** · *2026-12-13*
-  - Décadas después de la caída del Muro de Berlín, la capital de Chipre sigue dividida en dos... ¿qué pasó y qué sigue pasando?
-- **[Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 13 muertos y 1.800 heridos](https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss)** · *2026-12-13*
-  - Las autoridades no han descartado que un acto de sabotaje haya provocado las múltiples explosiones que arrasaron la planta y la localidad vecina.
-- **["Me estoy borrando uno a uno los 250 tatuajes que mi abusiva expareja me hizo en todo el cuerpo"](https://www.bbc.com/mundo/articles/c3qj51nw5k4jo?at_medium=RSS&at_campaign=rss)** · *2026-12-13*
-  - Según Joke, los cerca de 250 tatuajes que tenía en la cara y el cuerpo la hacían sentir como "una especie de propiedad" y "sucia".
-- **[Por qué viven células de otros seres humanos en nuestro cuerpo y cómo pueden estar moldeando nuestra salud](https://www.bbc.com/mundo/articles/c62kl721y3eko?at_medium=RSS&at_campaign=rss)** · *2026-12-13*
-  - Las llamadas células quiméricas podrían dar nuevas pistas sobre nuestra herencia genética y sobre cómo funcionan nuestros cuerpos.
-- **[De "El gran debut" a "La bola negra": las 26 mejores películas de 2026, según los críticos de la BBC](https://www.bbc.com/mundo/articles/c6j9mg9ermrdo?at_medium=RSS&at_campaign=rss)** · *2026-12-13*
-  - Los críticos de cine de la BBC Caryn James y Nicholas Barber eligen lo más destacado del año en el ámbito cinematográfico: desde una comedia dramática con Julianne Moore que ha cautivado al público, hasta una épica histórica española de…
+- **[Putin asegura que la guerra de Ucrania "no es una invasión ilegal" en una desafiante intervención en la cumbre del G-20](https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss)** · *2026-12-14*
+  - El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida.
+- **[Cumbre del G-20: cómo Trump convirtió a Miami en el centro de la política mundial](https://www.bbc.com/mundo/articles/c61742jl2l8yo?at_medium=RSS&at_campaign=rss)** · *2026-12-14*
+  - Desde el regreso de Trump a la Casa Blanca, el sur de Florida se ha convertido en un centro del poder político y diplomático estadounidense.
+- **[Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida](https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss)** · *2026-12-14*
+  - El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.
+- **[Muere a los 94 años el cacique Raoni Metuktire, el líder indígena que hizo que al mundo le importara la Amazonía](https://www.bbc.com/mundo/articles/ckz74zzxgrpno?at_medium=RSS&at_campaign=rss)** · *2026-12-14*
+  - Raoni se convirtió en un ícono dentro y fuera de Brasil de la lucha de las comunidades indígenas por su territorio.
+- **[Ohitorisama: el arte japonés de comer a solas y por qué es algo que merece la pena disfrutar](https://www.bbc.com/mundo/articles/c6z74g1850q2o?at_medium=RSS&at_campaign=rss)** · *2026-12-14*
+  - En Japón, sentirse bienvenido en un restaurante cuando se acude sin compañía suele empezar en la puerta.
 
 ## El País — Internacional
 
-- **[Lisnard, el Milei francés que amenaza a Le Pen](https://elpais.com/internacional/2026-12-13/lisnard-el-milei-frances-que-amenaza-a-le-pen.html)** · *2026-12-13*
-  - El alcalde ultraliberal de Cannes, que propone desmantelar el Estado del bienestar, está disparado en las encuestas y parece ahora mismo el único capaz de disputarle una segunda vuelta a la líder de la extrema derecha
-- **[Netanyahu batalla para que Eisenkot sea un breve paréntesis en su reinado](https://elpais.com/internacional/2026-12-13/netanyahu-batalla-para-que-eisenkot-sea-un-breve-parentesis-en-su-reinado.html)** · *2026-12-13*
-  - El veterano líder del Likud moviliza a la calle y deslegitima al nuevo Ejecutivo. Tres días después de perder el poder, ya se define como “próximo primer ministro de Israel”
-- **[Los supervivientes de la explosión en Serbia: “Fue como una bomba atómica, de pronto se hizo de día”](https://elpais.com/internacional/2026-12-13/los-supervivientes-de-la-explosion-en-serbia-fue-como-una-bomba-atomica-de-pronto-se-hizo-de-dia.html)** · *2026-12-13*
-  - Los damnificados lamentan la destrucción de sus viviendas mientras las autoridades improvisan albergues de emergencia
+- **[El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás](https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html)** · *2026-12-14*
+  - El primer ministro, Gadi Eisenkot, cumple su promesa electoral apenas cuatro días después de jurar el cargo
+- **[Un terremoto golpea China y deja al menos 62 muertos](https://elpais.com/internacional/2026-12-14/un-terremoto-golpea-china-y-deja-decenas-de-muertos.html)** · *2026-12-14*
+  - El seísmo, con una magnitud de 5,8 y epicentro en el noroeste del país, ha causado más de 120 heridos
+- **[Serbia afronta una de sus peores tragedias con un Gobierno en funciones y sin credibilidad](https://elpais.com/internacional/2026-12-14/serbia-afronta-una-de-sus-peores-tragedias-con-un-gobierno-en-funciones-y-sin-credibilidad.html)** · *2026-12-14*
+  - Las sucesivas explosiones de Baric culminan una cadena de catástrofes mortales en el país que llevaron a la derrota del Ejecutivo de Alexandar Vucic frente a la Lista Estudiantil
 - **[La esperanza se abre paso en Israel](https://elpais.com/internacional/2026-12-13/la-esperanza-se-abre-paso-en-israel.html)** · *2026-12-13*
   - La retórica agresiva y expansionista de Netanyahu no ha sido sustituida por una de signo contrario, sino por cambios sutiles aunque significativos
 - **[Poco pueden esperar de Eisenkot los palestinos](https://elpais.com/internacional/2026-12-12/que-le-espera-a-palestina-con-el-nuevo-gobierno-israeli.html)** · *2026-12-12*
@@ -47,16 +47,16 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.eldiplo.org/feed/](h
 
 ## The Conversation — Global
 
-- **[How to be thoughtful about the toys you choose for children this Christmas](https://theconversation.com/how-to-be-thoughtful-about-the-toys-you-choose-for-children-this-christmas-298496)** · *2026-12-13*
-  - Understanding different types of play can help you choose a toy suited to a child and their particular needs.
-- **[Love a Christmas gift card? Here’s why retailers love them even more](https://theconversation.com/love-a-christmas-gift-card-heres-why-retailers-love-them-even-more-298490)** · *2026-12-13*
-  - Gift cards are a convenient gift, but many shoppers don’t realise how lucrative they are for retailers.
-- **[For people in a suicidal crisis, an emergency department can offer hope. But patients don’t always get the care they need](https://theconversation.com/for-people-in-a-suicidal-crisis-an-emergency-department-can-offer-hope-but-patients-dont-always-get-the-care-they-need-294857)** · *2026-12-13*
-  - Around 43% of people who died by suicide between 2011 and 2020 visited an emergency department in the 12 months prior. Were opportunities to help missed?
-- **[One of the strongest El Niños on record is about to peak. What can science tell us about it?](https://theconversation.com/one-of-the-strongest-el-ninos-on-record-is-about-to-peak-what-can-science-tell-us-about-it-297818)** · *2026-12-13*
-  - Climate experts explain what we currently know about the El Niño forming in the Pacific.
-- **[AI is making cyber crime cheaper. Can Australian businesses catch up?](https://theconversation.com/ai-is-making-cyber-crime-cheaper-can-australian-businesses-catch-up-298720)** · *2026-12-13*
-  - Technology is forcing a reckoning for businesses over how they earn and keep consumers’ trust.
+- **[AI-powered toys or trusty old favourites? What young brains need this Christmas](https://theconversation.com/ai-powered-toys-or-trusty-old-favourites-what-young-brains-need-this-christmas-296929)** · *2026-12-14*
+  - AI-powered toys may be the latest Christmas craze, but decades of research into early childhood development point to the benefits of much simpler gifts.
+- **[Trump administration’s crackdown on American Bar Association is about more than law school standards](https://theconversation.com/trump-administrations-crackdown-on-american-bar-association-is-about-more-than-law-school-standards-299125)** · *2026-12-14*
+  - The Trump administration is not the first to question the American Bar Association’s accreditation practices, though it is the first to end its accreditation role.
+- **[Canada’s new foreign policy drops more than just the feminist label — it lacks any feminist substance](https://theconversation.com/canadas-new-foreign-policy-drops-more-than-just-the-feminist-label-it-lacks-any-feminist-substance-299065)** · *2026-12-14*
+  - Read against Canada’s 2005 International Policy Statement, the new North Star suggests the country is moving backward.
+- **[How a 1988 videocassette law became the Supreme Court’s new weapon against online tracking](https://theconversation.com/how-a-1988-videocassette-law-became-the-supreme-courts-new-weapon-against-online-tracking-298980)** · *2026-12-14*
+  - What you watch can reveal a lot about you. A Supreme Court ruling gives more people a way to protect that information.
+- **[Why inclusive municipal recreation needs to be about more than just ramps](https://theconversation.com/why-inclusive-municipal-recreation-needs-to-be-about-more-than-just-ramps-270034)** · *2026-12-14*
+  - Municipalities have a responsibility — and a new guide — to make recreation inclusive for people with disabilities.
 
 ## Nueva Sociedad
 
