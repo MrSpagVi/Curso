@@ -6,7 +6,7 @@ title: Actualidad
 
 Últimos titulares de fuentes que dictan agenda en ciencia política y geopolítica. Actualizado automáticamente cada día (vía GitHub Actions).
 
-_Última actualización: 2026-12-16 16:30 UTC_
+_Última actualización: 2026-12-17 12:07 UTC_
 
 !!! tip "Ritual mensual — #actualidad"
     El último sábado de cada mes: agarrá **un** titular de los de abajo y escribí **300 palabras** aplicándole **2 autores** del último mes que leíste. ¿Qué diría cada uno? ¿En qué chocan? No resumas la noticia — usala como caso para pensar con las herramientas que venís construyendo. Guardá el texto con el tag `#actualidad` en tu sistema de notas. Esto convierte la teoría en criterio sobre la coyuntura: el objetivo del plan no es citar a Maquiavelo, es leer el presente con él.
@@ -17,25 +17,25 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.realinstitutoelcano.
 
 ## BBC News Mundo
 
-- **["Mi mayor miedo es salir de casa y al volver no encontrar a mi familia": Samer Alwazir González, el joven palestino-nicaragüense que busca salir de Gaza](https://www.bbc.com/mundo/articles/ck62pj0exyq1o?at_medium=RSS&at_campaign=rss)** · *2026-12-16*
-  - Este joven de 29 años viajó a la Franja cinco años atrás para asistir a una boda, y desde ese momento no ha podido regresar al lugar que considera su hogar.
-- **[Llegué a tener tanto dolor por mi endometriosis que pedí la eutanasia en Colombia](https://www.bbc.com/mundo/articles/cr1ewj62n0eeo?at_medium=RSS&at_campaign=rss)** · *2026-12-16*
-  - Durante 20 años, los médicos acusaron a la colombiana Melisa Gaona de exagerar o fingir su dolor.
-- **[Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.](https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss)** · *2026-12-16*
-  - El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021.
-- **["Apología de la traición": el psicoanalista que normaliza el deseo de ser infiel a nuestra pareja](https://www.bbc.com/mundo/articles/c6jd74052jkgo?at_medium=RSS&at_campaign=rss)** · *2026-12-16*
-  - Lucas Bulamah, autor de "Sobre el amor y su reverso: una apología de la traición", propone otorgar un lugar destacado a la infidelidad no solo en el psicoanálisis, sino también en la construcción de nuestras relaciones.
-- **["Avengers Doomsday es una película perezosa, pero ofrece a los fans justo lo que quieren": la crítica de la BBC sobre la nueva entrega de Marvel](https://www.bbc.com/mundo/articles/cmrlgywpr3rxo?at_medium=RSS&at_campaign=rss)** · *2026-12-16*
-  - El reencuentro más reciente del equipo de los "Vengadores" reúne a casi todos los personajes de Marvel que han aparecido en pantalla, pero "peca de ser conservador".
+- **[Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá](https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss)** · *2026-12-17*
+  - En el centro del conflicto se encuentra una cuestión que ha dividido al país durante mucho tiempo: el arsenal de Hezbolá y la cuestión de quién tiene derecho a poseer armas.
+- **[Trump veta una ley que exigía divulgar más documentos sobre Epstein minutos antes de que venciera el plazo](https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss)** · *2026-12-17*
+  - El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual.
+- **[Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía "a dos velocidades"](https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss)** · *2026-12-16*
+  - Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?
+- **["Nos despedimos de ella porque pensábamos que se moría": la bebé española salvada gracias a unos diminutos pulmones de una donante](https://www.bbc.com/mundo/articles/cmkg5548dg5eo?at_medium=RSS&at_campaign=rss)** · *2026-12-17*
+  - Julieta recibió un trasplante de ambos pulmones que le ha salvado la vida. Los órganos procedían de otra bebé que falleció a los tres días de nacer y que es considerada la donante más joven del mundo.
+- **[Por qué los momentos de soledad son una oportunidad para mejorar nuestra salud mental](https://www.bbc.com/mundo/articles/c9e85j325p74o?at_medium=RSS&at_campaign=rss)** · *2026-12-17*
+  - Los "influencers de la soledad" celebran el tiempo que pasas a solas con tus pensamientos. La ciencia sugiere que podrían tener razón, si adoptas la mentalidad adecuada.
 
 ## El País — Internacional
 
-- **[Trump y Xi se reúnen en una cena privada para discutir “salvaguardas” para controlar la inteligencia artificial](https://elpais.com/internacional/2026-12-16/trump-y-xi-se-reunen-para-discutir-salvaguardas-para-controlar-la-ia.html)** · *2026-12-16*
-  - El presidente de EE UU asegura estar dispuesto a imponer reglamentos si China también los acepta
-- **[La explosión de la fábrica de municiones en Serbia abre una grieta en el rearme de Europa](https://elpais.com/internacional/2026-12-16/la-explosion-de-la-fabrica-de-municiones-en-serbia-abre-una-grieta-en-el-rearme-de-europa.html)** · *2026-12-16*
-  - Solo hay otra instalación en el continente que produce TNT, la carga de proyectiles de artillería, granadas de mano o minas antipersona
-- **[Se agota el tiempo en la carrera por la ONU: el bloqueo de las potencias aumenta la posibilidad de un liderazgo interino](https://elpais.com/internacional/2026-12-16/se-agota-el-tiempo-en-la-carrera-por-la-onu-el-bloqueo-de-las-potencias-aumenta-la-posibilidad-de-un-liderazgo-interino.html)** · *2026-12-16*
-  - El Consejo de Seguridad tiene previsto volver a votar este miércoles tras la reunión de líderes del G-20, en la que Londres mantuvo su veto a la emiratí Nusseibeh. Un experto considera prácticamente “inevitable” el choque
+- **[El Tribunal Penal Internacional dicta las dos primeras órdenes de arresto contra militares venezolanos por delitos de lesa humanidad](https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html)** · *2026-12-17*
+  - La Corte afirma que Alexander Granko Arteaga e Iván Hernández Dala formaron parte del plan del régimen chavista para “erradicar a la oposición”
+- **[Trump veta la ley que buscaba forzar la publicación de los archivos de Epstein pocos minutos antes de que entrara en vigor](https://elpais.com/internacional/2026-12-17/trump-veta-la-ley-para-forzar-la-publicacion-de-los-archivos-de-epstein-minutos-antes-de-que-entrara-en-vigor.html)** · *2026-12-17*
+  - La Cámara de Representantes votará este jueves para intentar anular la decisión
+- **[La ONU se dirige a un liderazgo interino tras fracasar una nueva votación para sustituir a Guterres](https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html)** · *2026-12-16*
+  - El bloqueo se mantiene por el veto de Londres a la emiratí Nusseibeh, muy polémica por el papel de su país en Sudán, y el bloqueo de Washington y Moscú a la costarricense Grynspan
 - **[Xi y Trump, de tú a tú](https://elpais.com/internacional/2026-12-16/xi-y-trump-de-tu-a-tu.html)** · *2026-12-16*
   - Los mandatarios de las dos grandes potencias del mundo, más preocupados por si mismos que por las salvaguardas de la inteligencia artificial
 - **[El G-20 trumpista en Mar-a-Lago: horrendo retrato de una época](https://elpais.com/internacional/2026-12-16/el-g-20-trumpista-en-mar-a-lago-horrendo-retrato-de-una-epoca.html)** · *2026-12-16*
@@ -47,16 +47,16 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.eldiplo.org/feed/](h
 
 ## The Conversation — Global
 
-- **[The famous festive Irish hospitality was a year-long legal obligation in medieval times](https://theconversation.com/the-famous-festive-irish-hospitality-was-a-year-long-legal-obligation-in-medieval-times-298624)** · *2026-12-16*
-  - According to the law of the land, people of lower rank were duty-bound to provide hospitality for those of higher status.
-- **[A Christmas Carol: what Dickens’ spirits tell us about our enduring fascination with ghosts](https://theconversation.com/a-christmas-carol-what-dickens-spirits-tell-us-about-our-enduring-fascination-with-ghosts-298753)** · *2026-12-16*
-  - Like Dickens’ Christmas ghosts, the dead are not simply figures of the past, but are understood as influencing the present and futures of the living.
-- **[Better brain scans are changing how doctors spot multiple sclerosis – and sometimes overturning old diagnoses](https://theconversation.com/better-brain-scans-are-changing-how-doctors-spot-multiple-sclerosis-and-sometimes-overturning-old-diagnoses-296889)** · *2026-12-16*
-  - A neurologist explains how advances in brain imaging could help people with multiple sclerosis receive earlier and more accurate diagnoses.
-- **[Why chasing clicks with polarising content can cost news publishers their subscribers](https://theconversation.com/why-chasing-clicks-with-polarising-content-can-cost-news-publishers-their-subscribers-287220)** · *2026-12-16*
-  - Polarising stories win clicks, not subscribers. Our study of 120,000 newspaper readers finds they can even cost subscriptions at politically charged moments.
-- **[Gadi Eisenkot’s fragile new government in Israel faces huge challenges](https://theconversation.com/gadi-eisenkots-fragile-new-government-in-israel-faces-huge-challenges-299015)** · *2026-12-16*
-  - Gadi Eisenkot has cobbled together a disparate coalition with many competing policy aims.
+- **[The ten best albums of 2026 – according to music experts](https://theconversation.com/the-ten-best-albums-of-2026-according-to-music-experts-296618)** · *2026-12-17*
+  - From Paul McCartney to Godflesh, the best albums of 2026 our picks for this year span diverse genres and tastes.
+- **[Labelling AI-generated content is our best defence against disinformation. Here’s why](https://theconversation.com/labelling-ai-generated-content-is-our-best-defence-against-disinformation-heres-why-296725)** · *2026-12-17*
+  - A researcher who helped define the EU’s AI watermarking rulebook argues why telling people what was created or altered by a machine supports democratic resilience against manipulation.
+- **[Trap Feijóo and ‘Big Zohran’: politicians are learning to embrace the memes meant to mock them](https://theconversation.com/trap-feijoo-and-big-zohran-politicians-are-learning-to-embrace-the-memes-meant-to-mock-them-299158)** · *2026-12-17*
+  - Politicians used to fear becoming a meme. Now, some actively try to make it happen.
+- **[Victorian upper house result: 16 Coalition, nine One Nation, nine Greens, six Labor](https://theconversation.com/victorian-upper-house-result-16-coalition-nine-one-nation-nine-greens-six-labor-299180)** · *2026-12-17*
+  - The Wilson Coalition government now has a healthy majority in both houses of parliament.
+- **[Grattan on Friday: Not even AI can tell us how fortunes will move for Albanese, Taylor and Hanson in 2027](https://theconversation.com/grattan-on-friday-not-even-ai-can-tell-us-how-fortunes-will-move-for-albanese-taylor-and-hanson-in-2027-298501)** · *2026-12-17*
+  - The past year has delivered two powerful, very different knocks to the government. Albanese will likely have the worst Christmas of the three main leaders.
 
 ## Nueva Sociedad
 
