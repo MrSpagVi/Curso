@@ -6,7 +6,7 @@ title: Actualidad
 
 Últimos titulares de fuentes que dictan agenda en ciencia política y geopolítica. Actualizado automáticamente cada día (vía GitHub Actions).
 
-_Última actualización: 2026-12-20 11:25 UTC_
+_Última actualización: 2026-12-21 13:52 UTC_
 
 !!! tip "Ritual mensual — #actualidad"
     El último sábado de cada mes: agarrá **un** titular de los de abajo y escribí **300 palabras** aplicándole **2 autores** del último mes que leíste. ¿Qué diría cada uno? ¿En qué chocan? No resumas la noticia — usala como caso para pensar con las herramientas que venís construyendo. Guardá el texto con el tag `#actualidad` en tu sistema de notas. Esto convierte la teoría en criterio sobre la coyuntura: el objetivo del plan no es citar a Maquiavelo, es leer el presente con él.
@@ -17,25 +17,25 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.realinstitutoelcano.
 
 ## BBC News Mundo
 
-- **[Las adolescentes vulnerables captadas por Rusia para envenenar a soldados en Ucrania](https://www.bbc.com/mundo/articles/crjwjjzg9479o?at_medium=RSS&at_campaign=rss)** · *2026-12-20*
-  - Unos 60 soldados ucranianos han sido víctimas de esta táctica y varias de las sospechosas eran menores de edad, según la policía.
+- **[Construyeron un imperio de fianzas para migrantes valorado en US$200 millones y ahora enfrentan graves acusaciones de abuso sexual](https://www.bbc.com/mundo/articles/cmkgkeg37v9eo?at_medium=RSS&at_campaign=rss)** · *2026-12-21*
+  - Cinco jóvenes han denunciado haber sufrido agresiones sexuales por parte de los antiguos propietarios de una importante empresa de servicios migratorios de EE.UU.
+- **[Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)](https://www.bbc.com/mundo/articles/cwzr5remp11ko?at_medium=RSS&at_campaign=rss)** · *2026-12-21*
+  - A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo.
 - **["El secreto de los sobrevivientes": el periodista que investigó el accidente de avión del Chapecoense en el que 6 personas se salvaron y 71 murieron](https://www.bbc.com/mundo/articles/crlyej0v1w8lo?at_medium=RSS&at_campaign=rss)** · *2026-12-20*
   - Un periodista argentino pasó diez años investigando la caída del avión que transportaba al Chapecoense y las circunstancias que hicieron posible que seis personas sobrevivieran.
-- **[Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu](https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss)** · *2026-12-20*
-  - Las protestas han sido lideradas por el ex primer ministro Benjamin Netanyahu, quien pide el fin de la actual coalición.
-- **["Nunca había visto nada igual en mis 25 años informando sobre ciberseguridad": qué es Artex, la herramienta de IA que está potenciando hackeos masivos](https://www.bbc.com/mundo/articles/cm0rkkr7wvvwo?at_medium=RSS&at_campaign=rss)** · *2026-12-20*
-  - En los últimos dos meses se ha producido una explosión de ciberataques que ha afectado tanto a servicios como a grandes marcas.
-- **["Un enjambre de horrores cotidianos": esta pulsera escuchó mis conversaciones privadas durante semanas](https://www.bbc.com/mundo/articles/cwg7l7k9x73mo?at_medium=RSS&at_campaign=rss)** · *2026-12-20*
-  - Mira a tu alrededor. ¿Alguien lleva puesto un Apple Watch? Podrían estar grabándote. Los dispositivos con inteligencia artificial que siempre están escuchando se están extendiendo, y no estamos preparados para las consecuencias.
+- **[Cómo una funcionaria de servicios sociales consiguió revelar el asesinato de una mujer y encontrar al culpable](https://www.bbc.com/mundo/articles/c84gnndy6v5qo?at_medium=RSS&at_campaign=rss)** · *2026-12-21*
+  - El asesino George Gordon fue descubierto haciéndose pasar por un asistente social de Delia McInerney, su víctima
+- **[14 de las mejores imágenes de 2026](https://www.bbc.com/mundo/articles/cw8dvdj3vld1o?at_medium=RSS&at_campaign=rss)** · *2026-12-21*
+  - Desde Gaza hasta la Luna, este 2026 ha sido un año intenso que también nos ha dejado imagenes inovidables.
 
 ## El País — Internacional
 
-- **[Los palestinos cristianos viven su Navidad más amarga](https://elpais.com/internacional/2026-12-20/los-palestinos-cristianos-viven-su-navidad-mas-amarga.html)** · *2026-12-20*
-  - El ataque de colonos israelíes radicales contra dos iglesias y un monasterio de Cisjordania genera inquietud entre la minoría, después de tres años difíciles en los que decenas de familias han migrado a otros países
-- **[“No sabemos hacia dónde vamos”: la crisis de la ONU sume al organismo en el desconcierto](https://elpais.com/internacional/2026-12-20/no-sabemos-hacia-donde-vamos-la-crisis-de-la-onu-sume-al-organismo-en-el-desconcierto.html)** · *2026-12-20*
-  - La incapacidad de las grandes potencias para ponerse de acuerdo en el nombre del próximo líder empuja a Naciones Unidas a territorio desconocido
-- **[Una ONU debilitada en un mundo que la necesita más que nunca](https://elpais.com/internacional/2026-12-20/una-onu-debilitada-en-un-mundo-que-la-necesita-mas-que-nunca.html)** · *2026-12-20*
-  - La crisis por el liderazgo de Naciones Unidas ahonda los problemas del único foro del mundo que sienta en la misma mesa a enemigos irreconciliables
+- **[Polonia revela un intento frustrado de sabotaje de los servicios secretos rusos en Gdansk](https://elpais.com/internacional/2026-12-21/polonia-revela-un-intento-frustrado-de-sabotaje-de-los-servicios-secretos-rusos-en-gdansk.html)** · *2026-12-21*
+  - Los servicios de seguridad detienen a cuatro ciudadanos polacos acusados de planear un incendio en un almacén de suministros destinados a Ucrania a las órdenes del GRU
+- **[Serbia pide ayuda a la UE para investigar la autoría de la explosión de la fábrica de Baric](https://elpais.com/internacional/2026-12-21/un-equipo-de-investigadores-europeos-se-suma-a-las-pesquisas-de-la-explosion-mortal-de-la-fabrica-de-municion-en-serbia.html)** · *2026-12-21*
+  - La inteligencia estadounidense ve la mano de Rusia detrás del incidente, que ha provocado la muerte de 16 personas
+- **[La ‘madrasización’ de Afganistán: cómo los talibanes adoctrinan a la infancia en su ideología radical](https://elpais.com/internacional/2026-12-21/la-madrasizacion-de-afganistan-como-los-talibanes-adoctrinan-a-la-infancia-en-su-ideologia-radical.html)** · *2026-12-21*
+  - Los fundamentalistas han decidido unificar el programa educativo de las escuelas primarias públicas y las coránicas, cuyo número se ha practicamente quintuplicado
 - **[Delirio trumpista en Doral, naufragio en Washington](https://elpais.com/internacional/2026-12-20/delirio-trumpista-en-doral-naufragio-en-washington.html)** · *2026-12-20*
   - Trump organizó su apoteosis en la cumbre del G-20 en Miami mientras en el Capitolio se fraguaba la deserción de las tropas republicanas
 - **[Xi y Trump, de tú a tú](https://elpais.com/internacional/2026-12-16/xi-y-trump-de-tu-a-tu.html)** · *2026-12-16*
@@ -47,16 +47,16 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.eldiplo.org/feed/](h
 
 ## The Conversation — Global
 
-- **[‘Butchered like an Easter chicken’: how Igbo football headlines in Nigeria serve up defeat](https://theconversation.com/butchered-like-an-easter-chicken-how-igbo-football-headlines-in-nigeria-serve-up-defeat-297442)** · *2026-12-19*
-  - Rich in culture and often hilarious, these headlines help keep an indigenous language alive and relevant.
-- **[Streaming platforms like Tidal have implemented AI music bans, even as some listeners embrace AI-generated tracks](https://theconversation.com/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks-298325)** · *2026-12-18*
-  - People overwhelmingly say they favor human-made music. But experiments suggest that actually listening to AI-generated songs can soften that preference.
-- **[Forget the Odyssey – follow the true story of 10,000 Greek mercenaries fighting for their lives across ancient Persia](https://theconversation.com/forget-the-odyssey-follow-the-true-story-of-10-000-greek-mercenaries-fighting-for-their-lives-across-ancient-persia-297769)** · *2026-12-18*
-  - The Anabasis is one of the first war diaries ever written, but surprisingly this epic story has never received the big screen treatment.
-- **[How ‘lad culture’ and the 2000s comedy scene enabled abusers](https://theconversation.com/how-lad-culture-and-the-2000s-comedy-scene-enabled-abusers-298168)** · *2026-12-18*
-  - People like Russell Brand were enabled by an industry that excuses and protects them.
-- **[AI is changing the cybersecurity threats facing Canada. Is the country ready?](https://theconversation.com/ai-is-changing-the-cybersecurity-threats-facing-canada-is-the-country-ready-299420)** · *2026-12-18*
-  - AI is making cyberattacks faster and easier to launch. Ottawa’s new action plan is welcome, but protecting essential services requires more than household preparedness.
+- **[A U.K. ‘rape gang’ report was found in the Milwaukee mosque gunman’s manifesto. Here’s why it matters](https://theconversation.com/a-u-k-rape-gang-report-was-found-in-the-milwaukee-mosque-gunmans-manifesto-heres-why-it-matters-299332)** · *2026-12-21*
+  - A real abuse scandal in English towns was turned into an anti-Muslim conspiracy theory, and that theory now travels internationally and inspires violence.
+- **[‘Tis the season to 'Be Ready’: why Christmas is Britain’s biggest prepping exercise](https://theconversation.com/tis-the-season-to-be-ready-why-christmas-is-britains-biggest-prepping-exercise-298389)** · *2026-12-21*
+  - If your pantry is fuller than usual during the holiday season, you may have more in common with preppers than you realise.
+- **[Three decades after the end of civil war, peace and prosperity elude Guatemalans](https://theconversation.com/three-decades-after-the-end-of-civil-war-peace-and-prosperity-elude-guatemalans-297936)** · *2026-12-21*
+  - Despite a UN accord meant to bring peace, security in Guatemala remains a major concern, as does widespread poverty and the havoc wrought by the illegal drug trade.
+- **[Genes might determine which diet is best for your brain](https://theconversation.com/genes-might-determine-which-diet-is-best-for-your-brain-299142)** · *2026-12-21*
+  - This latest research challenges the idea that the same dietary advice works for everyone when it comes to brain health.
+- **[Are these four popular new year resolutions good for the planet? An expert worked it out](https://theconversation.com/are-these-four-popular-new-year-resolutions-good-for-the-planet-an-expert-worked-it-out-297766)** · *2026-12-21*
+  - New year resolutions might make you feel good, but are they good for the planet as well?
 
 ## Nueva Sociedad
 
