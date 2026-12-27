@@ -6,7 +6,7 @@ title: Actualidad
 
 Últimos titulares de fuentes que dictan agenda en ciencia política y geopolítica. Actualizado automáticamente cada día (vía GitHub Actions).
 
-_Última actualización: 2026-12-26 12:10 UTC_
+_Última actualización: 2026-12-27 12:24 UTC_
 
 !!! tip "Ritual mensual — #actualidad"
     El último sábado de cada mes: agarrá **un** titular de los de abajo y escribí **300 palabras** aplicándole **2 autores** del último mes que leíste. ¿Qué diría cada uno? ¿En qué chocan? No resumas la noticia — usala como caso para pensar con las herramientas que venís construyendo. Guardá el texto con el tag `#actualidad` en tu sistema de notas. Esto convierte la teoría en criterio sobre la coyuntura: el objetivo del plan no es citar a Maquiavelo, es leer el presente con él.
@@ -26,29 +26,29 @@ _Última actualización: 2026-12-26 12:10 UTC_
 
 ## BBC News Mundo
 
+- **[Por qué las superpotencias del mundo son más frágiles de lo que parecen](https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss)** · *2026-12-27*
+  - ¿Podría un cambio repentino producirse más rápidamente de lo que nadie piensa?, pregunta el editor de asuntos internacionales de la BBC.
+- **[Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla](https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss)** · *2026-12-27*
+  - El USS Hershel "Woody" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.
 - **[6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)](https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss)** · *2026-12-26*
   - La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica. ¿Cómo se explica su disolución tan rápida e…
 - **[Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño](https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss)** · *2026-12-26*
   - Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.
-- **[China advierte de un caos económico mundial por la ley estadounidense sobre chips](https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss)** · *2026-12-26*
-  - Trump ha reconocido que la legislación "probablemente provocaría una guerra comercial a gran escala, y algo peor".
-- **[Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad](https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&at_campaign=rss)** · *2026-12-26*
-  - Cada 25 de diciembre, millones de personas en todo el mundo celebran el nacimiento de Jesús, pero esta fecha ya tenía un significado religioso en la antigua Roma.
-- **["El hijo del oligarca": la misteriosa muerte de un joven de 19 años que relata uno de los mejores libros de 2026](https://www.bbc.com/mundo/articles/cq0llgpy6g00o?at_medium=RSS&at_campaign=rss)** · *2026-12-26*
-  - El fascinante libro del periodista y autor estadounidense Patrick Radden Keefe sobre la muerte verídica de Zac Brettler a los 19 años fue el éxito literario más aclamado del año.
+- **[La rareza evolutiva del hoacín, el "pájaro apestoso" amazónico que come como una vaca](https://www.bbc.com/mundo/articles/cv988dnlr1ywo?at_medium=RSS&at_campaign=rss)** · *2026-12-26*
+  - El hoatzin nace con garras en las alas, trepa a los árboles, nada antes de poder volar y digiere la comida como una vaca. Su evolución sigue siendo un enigma para los científicos.
 
 ## El País — Internacional
 
-- **[Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba](https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html)** · *2026-12-26*
-  - Un vídeo verificado por Reuters muestra el barco a 12 kilómetros de Playa Covarrubias, al este de la isla, en medio de una creciente tensión entre Washington y La Habana
-- **[Arabia Saudí sufre la mayor sacudida económica en un lustro por Ormuz y los ataques hutíes](https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html)** · *2026-12-26*
-  - La economía caerá de forma notable este año y el régimen ve cómo sus sueños megalómanos se recortan, se posponen o incluso se abandonan
-- **[Rumania, a la caza de los drones rusos en sus aguas y en su cielo](https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html)** · *2026-12-26*
-  - Aviones militares rumanos y de países aliados han realizado 119 misiones en lo que va de año, casi cinco veces más que en 2025, para perseguir aeronaves supuestamente procedentes de Moscú, y han logrado derribar siete de ellas
+- **[Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut](https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html)** · *2026-12-26*
+  - El asesinato de Bilal Abu Issa es el de mayor entidad contra la milicia libanesa en un año. Un alto mando de Hamás y otras nueve personas mueren en otro ataque israelí en Gaza
+- **[Netanyahu llama a luchar “hasta que caiga el Gobierno” en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv](https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html)** · *2026-12-26*
+  - El líder de la oposición ha acusado al Ejecutivo de Eisenkot de vender el Estado a “partidarios del terrorismo”
+- **[Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”](https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html)** · *2026-12-27*
+  - El maltrato a los reclusos en las prisiones y centros militares de detención, agravado desde 2023, vuelve al foco con el cambio de Gobierno en Israel
+- **[Israel pugna por cambiar de rumbo](https://elpais.com/internacional/2026-12-27/israel-pugna-por-cambiar-de-rumbo.html)** · *2026-12-27*
+  - Nadie promueve tan intensamente la idea de que se trata de un viraje radical como Netanyahu, mientras Eisenkot se mueve con pies de plomo
 - **[Delirio trumpista en Doral, naufragio en Washington](https://elpais.com/internacional/2026-12-20/delirio-trumpista-en-doral-naufragio-en-washington.html)** · *2026-12-20*
   - Trump organizó su apoteosis en la cumbre del G-20 en Miami mientras en el Capitolio se fraguaba la deserción de las tropas republicanas
-- **[Xi y Trump, de tú a tú](https://elpais.com/internacional/2026-12-16/xi-y-trump-de-tu-a-tu.html)** · *2026-12-16*
-  - Los mandatarios de las dos grandes potencias del mundo, más preocupados por si mismos que por las salvaguardas de la inteligencia artificial
 
 ## Le Monde Diplomatique (Cono Sur)
 
@@ -56,16 +56,16 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.eldiplo.org/feed/](h
 
 ## The Conversation — Global
 
-- **[Carnival Calabar: the history, bands and politics of Nigeria’s Christmas festival](https://theconversation.com/carnival-calabar-the-history-bands-and-politics-of-nigerias-christmas-festival-298512)** · *2026-12-25*
-  - What started as a Caribbean carnival has become infused with local culture, storytelling, pageantry – and politics.
-- **[Why is it pink, and why does it smell like that? The chemistry of Christmas ham](https://theconversation.com/why-is-it-pink-and-why-does-it-smell-like-that-the-chemistry-of-christmas-ham-298875)** · *2026-12-24*
-  - To get the perfect glazed ham, we need the salts, smoke, spices, time and temperature to do their jobs.
-- **[How mysterious Persian astrologers became the ‘three kings’ of Christmas](https://theconversation.com/how-mysterious-persian-astrologers-became-the-three-kings-of-christmas-298008)** · *2026-12-24*
-  - In the original gospel story, three Zoroastrian magi visited Jesus. Over time, this tale was embellished, absorbing Jewish and Christian traditions.
-- **[Why do we say ‘Merry Christmas’ but ‘Happy New Year’?](https://theconversation.com/why-do-we-say-merry-christmas-but-happy-new-year-297831)** · *2026-12-24*
-  - We would never say ‘Merry New Year’ or ‘Merry Easter’. But we would like you to have a very merry Christmas.
-- **[The incoming gender equity policy that may change Aussie sport](https://theconversation.com/the-incoming-gender-equity-policy-that-may-change-aussie-sport-292234)** · *2026-12-24*
-  - Research shows gender balance on sports boards can strengthen governance and keep issues that matter to women and girls on the table.
+- **[2026 the deadliest year for Russian soldiers but Ukrainian civilians are paying a heavy price](https://theconversation.com/2026-the-deadliest-year-for-russian-soldiers-but-ukrainian-civilians-are-paying-a-heavy-price-295874)** · *2026-12-27*
+  - The pressure on both Russia’s military and Ukraine’s civilian population has greatly intensified.
+- **[Did you get a gift card for Christmas? You should spend it sooner rather than later](https://theconversation.com/did-you-get-a-gift-card-for-christmas-you-should-spend-it-sooner-rather-than-later-299035)** · *2026-12-27*
+  - They’re a great deal (for the businesses that sell them).
+- **[The history of eating humble pie: nothing got thrown away after a medieval Christmas feast](https://theconversation.com/the-history-of-eating-humble-pie-nothing-got-thrown-away-after-a-medieval-christmas-feast-296631)** · *2026-12-27*
+  - Medieval Christmas feasts were elaborate affairs but after the celebrations were over leftovers were turned into pies, stews and even used as fertiliser.
+- **[Cold water swimming while pregnant: what the limited research says](https://theconversation.com/cold-water-swimming-while-pregnant-what-the-limited-research-says-298521)** · *2026-12-27*
+  - Cold water swimming during pregnancy is becoming more popular, but little research has been done on its safety. Here’s what we do know.
+- **[You Can See Everything: why cinema needs to embrace a little uncertainty in 2027](https://theconversation.com/you-can-see-everything-why-cinema-needs-to-embrace-a-little-uncertainty-in-2027-298524)** · *2026-12-27*
+  - You Can See Everything challenges audiences to question what they are watching. Could other filmmakers follow its lead?
 
 ## Nueva Sociedad
 
