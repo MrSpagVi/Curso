@@ -6,7 +6,7 @@ title: Actualidad
 
 Últimos titulares de fuentes que dictan agenda en ciencia política y geopolítica. Actualizado automáticamente cada día (vía GitHub Actions).
 
-_Última actualización: 2026-12-28 15:11 UTC_
+_Última actualización: 2026-12-29 14:17 UTC_
 
 !!! tip "Ritual mensual — #actualidad"
     El último sábado de cada mes: agarrá **un** titular de los de abajo y escribí **300 palabras** aplicándole **2 autores** del último mes que leíste. ¿Qué diría cada uno? ¿En qué chocan? No resumas la noticia — usala como caso para pensar con las herramientas que venís construyendo. Guardá el texto con el tag `#actualidad` en tu sistema de notas. Esto convierte la teoría en criterio sobre la coyuntura: el objetivo del plan no es citar a Maquiavelo, es leer el presente con él.
@@ -17,29 +17,29 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.realinstitutoelcano.
 
 ## BBC News Mundo
 
-- **[Díaz-Canel dice que el ataque de EE.UU. a Cuba fue "un golpe limitado que provocó un herido"](https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss)**
-  - Tras meses de tensión, Donald Trump atacó La Habana en la madrugada del lunes. Miguel Díaz-Canel lo catalogó como un "golpe limitado" e informó que dejó un herido. Gobiernos de la región y el mundo comienzan a reaccionar a la noticia, y…
-- **[Qué se sabe sobre el ataque de "precisión" que EE.UU. lanzó contra Cuba](https://www.bbc.com/mundo/articles/cr200pdvzd2jo?at_medium=RSS&at_campaign=rss)** · *2026-12-28*
-  - El ataque de EE.UU. contra Cuba ocurre tras semanas de tensión entre ambos países y la movilización de equipos, personal y naves militares estadounidenses.
-- **[Miguel Díaz-Canel condena el ataque de EE.UU. a Cuba y lo califica como "golpe limitado" que deja un herido](https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss)** · *2026-12-28*
-  - El presidente de Estados Unidos, Donald Trump, afirmó que el "ataque de precisión" destruyó "la instalación militar y el astillero naval en el puerto de La Habana".
-- **[Por qué EE.UU. atacó a Cuba ahora y otras 3 preguntas clave sobre la operación militar contra la isla](https://www.bbc.com/mundo/articles/cmdxxn7lp7wno?at_medium=RSS&at_campaign=rss)** · *2026-12-28*
-  - Tras meses de tensiones, que se intensificaron en los últimos días, Washington lanzó una serie de bombardeos contra instalaciones militares de la isla caribeña.
-- **["Se veía el humo y la parte naranja oscura, como la candela": los testimonios de los cubanos que presenciaron el ataque de EE.UU.](https://www.bbc.com/mundo/articles/c84ggpw9z1epo?at_medium=RSS&at_campaign=rss)** · *2026-12-28*
-  - Varios testigos relataron el momento en que descubrieron que la isla estaba bajo ataque al escuchar el sonido de las explosiones.
+- **[3 posibles respuestas de Cuba al ataque de EE.UU.](https://www.bbc.com/mundo/articles/cv2dd3drjkrwo?at_medium=RSS&at_campaign=rss)** · *2026-12-29*
+  - Según los expertos consultados por BBC Mundo, La Habana tiene escaso margen de maniobra para responder a los bombardeos de Washington.
+- **[Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)](https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss)** · *2026-12-28*
+  - Estados Unidos asegura haber destruido un programa de armamento ofensivo cubano, pero los expertos cuestionan el alcance de la amenaza y destacan el deterioro de las Fuerzas Armadas de la isla.
+- **[Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela](https://www.bbc.com/mundo/articles/cq0llz3k80rzo?at_medium=RSS&at_campaign=rss)** · *2026-12-29*
+  - La captura de Nicolás Maduro en Venezuela abrió una nueva etapa de presión estadounidense sobre Cuba. Pero las diferencias políticas, militares e institucionales hacen mucho más difícil que Trump repita con éxito la fórmula venezolana en…
+- **[Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto](https://www.bbc.com/mundo/articles/c51kkmkwz4xeo?at_medium=RSS&at_campaign=rss)** · *2026-12-29*
+  - Los bombardeos del lunes por parte de EE.UU. abren una campaña de presión por una Cuba “libre” que, según analistas, puede derivar en un conflicto largo y sin salida clara.
+- **[Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares](https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss)** · *2026-12-28*
+  - La acción anunciada por Trump es trascendente desde el punto de vista político e histórico, aunque sus consecuencias son inciertas.
 
 ## El País — Internacional
 
-- **[Estados Unidos lanza un “ataque de precisión” contra Cuba](https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html)** · *2026-12-28*
-  - El presidente estadounidense dice que el objetivo era eliminar un “programa de drones”, tilda la operación de “éxito absoluto” y amenaza con más bombardeos si La Habana responde. El régimen cubano replica: “Patria o muerte, venceremos”
-- **[Ataque de EE UU a Cuba, en vivo | Trump califica la operación en Cuba de “absoluto éxito” y no descarta nuevos ataques](https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html)** · *2026-12-28*
-  - Cuba rompe relaciones diplomáticas con Estados Unidos | EE UU ataca la isla para “eliminar su programa de drones y misiles” y asegura que no tiene previstas más ofensivas | Díaz-Canel, presidente de Cuba: “Ha sido un ataque limitado, pero…
-- **[Las imágenes del supuesto armamento y drones que EE UU dice haber destruido en el ataque en Cuba](https://elpais.com/us/2026-12-28/las-imagenes-del-supuesto-armamento-y-drones-que-ee-uu-dice-haber-destruido-en-el-ataque-en-cuba.html)** · *2026-12-28*
-  - Trump asegura que que ha lanzado el ataque para eliminar el programa de misiles y drones de La Habana
+- **[El ataque de Estados Unidos abre una etapa de incertidumbre en el régimen cubano](https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html)** · *2026-12-29*
+  - El Gobierno de la isla exhibe una actitud de resistencia pétrea ante Trump, que ha mostrado su disposición a hablar con La Habana “por un breve período”
+- **[¿Un golpe limitado o un anticipo de una intervención más dura? Qué sigue tras el ataque de Trump a Cuba](https://elpais.com/us/2026-12-29/un-golpe-limitado-o-un-anticipo-de-una-intervencion-mas-dura-que-sigue-tras-el-ataque-de-trump-a-cuba.html)** · *2026-12-29*
+  - El presidente de EE UU ha alegado la defensa de la seguridad nacional para el bombardeo, mientras La Habana asegura que no dudará en defenderse
+- **[Del “no iniciaré guerras” a bombardear países en tres continentes: el giro militar de Trump](https://elpais.com/us/2026-12-29/del-no-iniciare-guerras-a-bombardear-paises-en-tres-continentes-el-giro-militar-de-trump.html)** · *2026-12-29*
+  - Con Cuba, las fuerzas de EE UU han atacado nueve países y bombardeado lanchas en el Caribe y el Pacífico sin la autorización del Congreso
+- **[Cuba y la ley del más fuerte](https://elpais.com/internacional/2026-12-28/cuba-y-la-ley-del-mas-fuerte.html)** · *2026-12-28*
+  - El bombardeo de Washington solo puede caracterizarse como una violación de la soberanía cubana sin justificación jurídica
 - **[Amanece en La Habana entre el miedo a una invasión y el deseo de cambio](https://elpais.com/internacional/2026-12-28/amanece-en-la-habana-entre-el-miedo-a-una-invasion-y-el-deseo-de-cambio.html)** · *2026-12-28*
   - Muchos piensan, dentro y fuera de Cuba, que lo último que necesita la isla es una escalada militar que aumente el sufrimiento de sus habitantes
-- **[Israel pugna por cambiar de rumbo](https://elpais.com/internacional/2026-12-27/israel-pugna-por-cambiar-de-rumbo.html)** · *2026-12-27*
-  - Nadie promueve tan intensamente la idea de que se trata de un viraje radical como Netanyahu, mientras Eisenkot se mueve con pies de plomo
 
 ## Le Monde Diplomatique (Cono Sur)
 
@@ -47,16 +47,16 @@ _Sin datos en esta ejecución. Visitar fuente: [https://www.eldiplo.org/feed/](h
 
 ## The Conversation — Global
 
-- **[Trump has attacked Cuba – what does this mean for the US and its neighbour?](https://theconversation.com/trump-has-attacked-cuba-what-does-this-mean-for-the-us-and-its-neighbour-299639)** · *2026-12-28*
-  - Trump says it has launched strikes on a Cuban missiles program. This ramps up the US’ economic attacks on the Caribbean state.
-- **[In Darkrooms, artist Gerard Byrne asks: what did we lose when photography went digital?](https://theconversation.com/in-darkrooms-artist-gerard-byrne-asks-what-did-we-lose-when-photography-went-digital-298953)** · *2026-12-28*
-  - Darkrooms isn’t nostalgic for analogue photography, but it does wonder where the spaces in which we can create and wait together might be found in our digitised world.
-- **[Travel writing often ruins the places it loves – but it could protect them instead](https://theconversation.com/travel-writing-often-ruins-the-places-it-loves-but-it-could-protect-them-instead-297873)** · *2026-12-28*
-  - Readers rarely treat travel books as a philosophy of open-ended discovery. Instead, they treat them like itineraries.
-- **[What day is it? The science of losing track of time between Christmas and New Year](https://theconversation.com/what-day-is-it-the-science-of-losing-track-of-time-between-christmas-and-new-year-297773)** · *2026-12-28*
-  - During the aptly named ‘Twixmas’ period, one day can easily blur into the next.
-- **[Why has the US attacked Cuba and what could happen next?](https://theconversation.com/why-has-the-us-attacked-cuba-and-what-could-happen-next-299638)** · *2026-12-28*
-  - The US has launched a ‘precision strike’ on Cuba, after months of heightened tensions.
+- **[20 years after Saddam Hussein’s execution, Iraq is still fighting the militias that filled the void](https://theconversation.com/20-years-after-saddam-husseins-execution-iraq-is-still-fighting-the-militias-that-filled-the-void-299386)** · *2026-12-29*
+  - Saddam’s death in 2006 created a power vacuum that was filled by militia groups, some backed by Iran.
+- **[Leaking urine when exercising is seen as a ‘fact of life’ for many women. It doesn’t have to be](https://theconversation.com/leaking-urine-when-exercising-is-seen-as-a-fact-of-life-for-many-women-it-doesnt-have-to-be-299641)** · *2026-12-29*
+  - Running, sneezing, jumping or coughing can all cause stress urinary incontinence.
+- **[Why do we ignore the people right in front of us to look at our phones?](https://theconversation.com/why-do-we-ignore-the-people-right-in-front-of-us-to-look-at-our-phones-297722)** · *2026-12-29*
+  - It’s called “phubbing” and it’s not just rudeness – there are psychological reasons too.
+- **[Ten unusual ways to die in early modern London – and what they reveal about how people explained death](https://theconversation.com/ten-unusual-ways-to-die-in-early-modern-london-and-what-they-reveal-about-how-people-explained-death-297770)** · *2026-12-29*
+  - Bills of mortality reveal not simply how early modern Londoners died, but how ordinary people tried to make death intelligible.
+- **[Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America](https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657)** · *2026-12-28*
+  - The animating logic behind Trump’s Cuba policy, as well as other forays into Latin America, appears to be some version of: ‘They will do as we say.’
 
 ## Nueva Sociedad
 
